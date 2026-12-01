@@ -926,5 +926,18 @@ const coffees = [
     alternativeNames: "Double double (Kanada), two cream, two sugar (angleško govoreče države).",
     origin: "Hamilton, Ontario, Kanada, 1964."
 },
+
+{
+    id: "affogato",
+    name: "Affogato",
+    category: "dessert",
+    cardImage: "images/affogato.jpg",
+    detailImage: "images/affogato_1.jpg",
+    description: "Affogato je italijanski kavni napitek oziroma sladica, ki nastane tako, da vroč espresso prelijemo čez kepico gelata z okusom fior di latte ali vanilije. Ime v italijanščini pomeni »utopljen«, kar slikovito opisuje, kaj se zgodi s sladoledom, ko ga prelijemo s kavo. V njem se prepletajo vroče in hladno, grenko in sladko. Običajen volumen napitka znaša cca. 120 mL, vsebnost kofeina pa okoli 64 mg. Postreže se vroč (kavna komponenta je vroča) v majhni skodelici. Če napitku dodamo malo likerja Kahlúa (kavni liker), grappa (italijanski tropinovec) ali amaretto (italijanski liker iz mareličnih koščic, grenkih mandljev, breskovih koščic ali mandljev, odvisno od proizvajalca), nastane napitek affogato corretto. Pri različici afragato pa sta združena karamelni espresso in vanilijev sladoled.",
+    preparation: "Za pripravo napitka affogato s pomočjo espresso aparata pripravimo dve porciji espressa, kar znese okoli 60 mL. Vanj za na konec odmerimo še kepico fior di latte ali vanilijevega gelata.",
+    caffeine: 1.5,
+    alternativeNames: "Affogato al caffè, caffè affogato (Italija).",
+    origin: "Italija, sredina 20. stoletja."
+},
     
 ];
