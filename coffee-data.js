@@ -228,7 +228,7 @@ const coffees = [
     cardImage: "images/breve.jpg",
     detailImage: "images/breve_1.webp",
     description: "Caffè breve je ameriški kavni napitek na osnovi dvojnega espressa (doppia), podoben caffè latte-ju, vendar je pripravljen s parjeno mešanico polnomastnega mleka in smetane (angl. half-and-half) v razmerju 1:1 namesto običajnega mleka. Zaradi tega velja za enega najbogatejših napitkov na osnovi espressa in mleka. Večja vsebnost mlečne maščobe ustvari gostejšo in bolj sladko skodelico kavnega napitka ter ublaži morebitno grenkobo dodanega espressa. Izraz breve izvira iz italijanščine in pomeni “kratek”. Količina napitka običajno znaša 300 mL, vsebnost kofeina pa okoli 128 mg. Postreže se ga vročega v veliki skodelici.",
-    preparation: "Za pripravo caffè breve najprej segrejemo in spenimo mešanico polnomastnega mleka in smetane (angl. half-and-half). Nato s pomočjo espresso aparata pripravimo dvojno porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg) oziroma doppio, kar je približno 60 mL) in jo nalijemo v veliko skodelico. Dodamo vroč half-and-half, pri tem pa zadržimo mlečno peno. Na koncu peno z žlico zajamemo in jo razporedimo po vrhu napitka.",
+    preparation: "Za pripravo caffè breve najprej segrejemo in spenimo mešanico polnomastnega mleka in smetane, narejeno s pomočjo aparata za stepanje (angl. half-and-half). Nato s pomočjo espresso aparata pripravimo dvojno porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg) oziroma doppio, kar je približno 60 mL) in jo nalijemo v veliko skodelico. Dodamo vroč half-and-half, pri tem pa zadržimo mlečno peno. Na koncu peno z žlico zajamemo in jo razporedimo po vrhu napitka.",
     caffeine: 2.5,
     alternativeNames: "Breve, breve latte (globalno), breve coffee, half-and-half latte (angleško govoreče države).",
     origin: "ZDA, 7. desetletje 20. stoletja."
@@ -921,7 +921,7 @@ const coffees = [
     cardImage: "images/double-double.jpg",
     detailImage: "images/double-double_1.avif",
     description: "Double-double (slo. dvojno-dvojno) je kanadsko naročilo kavnega napitka, ki pomeni filtriran kavni napitek z dvema porcijama smetane in dvema porcijama sladkorja. Postreže se vroč pogosto 295 mL, v veliki skodelici. Vsebnost kofeina napitka znaša med 140 mg in 205 mg. Izraz double-double je popularizirala veriga Tim Hortons, dokler ni postal skoraj sinonim s kanadsko identiteto. Leta 2004 je bil celo uvrščen v Canadian Oxford Dictionary (slo. Kanadski Oxfordov slovar). Tim Hortons zagotavlja doslednost okusa pri različnih velikostih skodelic s pomočjo dveh namenskih avtomatov: eden dozira smetano in mleko, drugi pa beli kristalni sladkor. Oba imata gumbe za izbiro velikosti skodelice in količine dodatkov. Kavo vedno nalijejo čez smetano in sladkor, da zagotovijo ustrezno razmerje sestavin. Napitek je mogoče pripraviti s smetano ali mlekom. Poleg napitka Double-double v Kanadi poznajo tudi različice kot so: regular (ena porcija smetane in ena porcija sladkorja), triple-triple (tri porcije smetane in tri porcije sladkorja), four-by-four  (štiri porcije smetane in štiri porcije sladkorja) ter Wayne Gretzky (devet porcij smetane in devet porcij sladkorja) poimenovano po hokejistu Waynu Gretzkyju in njegovi številki dresa 99.",
-    preparation: "Za pripravo napitka double-double najprej s pomočjo kavnega aparata pripravimo drip coffee, pri čemer voda perkolira skozi kavni sloj in poteče ekstrakcija trdno-tekoče. Nato 295 mL filtrata dodamo dve žlički sladkorja in premešamo. Sledi dodatek dveh porcij smetane, da se napitek obarva v karamelno rjavo. Napitek dodatno premešamo in postrežemo.",
+    preparation: "Za pripravo napitka double-double najprej s pomočjo kavnega aparata pripravimo drip coffee, pri čemer voda perkolira skozi kavni sloj in poteče ekstrakcija trdno-tekoče. Nato 295 mL filtrata dodamo dve žlički sladkorja in premešamo. Sledi dodatek dveh porcij smetane (narejenih s pomočjo aparata za stepanje), da se napitek obarva v karamelno rjavo. Napitek dodatno premešamo in postrežemo.",
     caffeine: {min: 2.5, max: 3.5},
     alternativeNames: "Double double (Kanada), two cream, two sugar (angleško govoreče države).",
     origin: "Hamilton, Ontario, Kanada, 1964."
@@ -938,6 +938,19 @@ const coffees = [
     caffeine: 1.5,
     alternativeNames: "Affogato al caffè, caffè affogato (Italija).",
     origin: "Italija, sredina 20. stoletja."
+},
+
+{
+    id: "espresso con panna",
+    name: "Espresso con panna",
+    category: "dessert",
+    cardImage: "images/espresso_con_panna.jpg",
+    detailImage: "images/Espresso_con_panna_1.jpg",
+    description: "",
+    preparation: "",
+    caffeine: ,
+    alternativeNames: "",
+    origin: ""
 },
     
 ];
