@@ -944,7 +944,7 @@ const coffees = [
     id: "espresso con panna",
     name: "Espresso con panna",
     category: "dessert",
-    cardImage: "images/espresso_con_panna.jpg",
+    cardImage: "images/espresso_con_panna.png",
     detailImage: "images/Espresso_con_panna_1.jpg",
     description: "Espresso con panna (slo. kavni napitek s smetano) je odmerek espressa, prelit s približno enako količino hladne stepene smetane. Napitek, ki izvira iz italijanske in dunajske kavne tradicije, ima skupno prostornino približno 40 mL. Postreže se ga vročega v zelo majhni skodelici. Njegova vsebnost kofeina pa znaša cca. 64 mg. Smetana ublaži izrazito grenkobo espressa, ne da bi ga razredčila, zato vsak požirek ponuja ravnovesje med značajem črnega kavnega napitka in sladkostjo sladice.",
     preparation: "Za pripravo napitka espresso con panna najprej s pomočjo espresso aparata pripravimo porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), ki znese cca. 30 mL. Nato pa na vrh dodamo stepeno smetano, ki jo pripravimo s pomočjo aparata za stepanje.",
