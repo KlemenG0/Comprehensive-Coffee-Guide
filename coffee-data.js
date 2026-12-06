@@ -952,5 +952,31 @@ const coffees = [
     alternativeNames: "Café viennois (Francija, Združeno kraljestvo), mini-einspänner (Dunaj, Avstrija).",
     origin: "Dilema med Italijo in Dunajem, Avstrija, začetek 20. stoletja."
 },
+
+{
+    id: "einspänner",
+    name: "Einspänner",
+    category: "dessert",
+    cardImage: "images/einspanner.png",
+    detailImage: "images/einspanner_1.jpg",
+    description: "Espresso con panna (slo. kavni napitek s smetano) je odmerek espressa, prelit s približno enako količino hladne stepene smetane. Napitek, ki izvira iz italijanske in dunajske kavne tradicije, ima skupno prostornino približno 40 mL. Postreže se ga vročega v zelo majhni skodelici. Njegova vsebnost kofeina pa znaša cca. 64 mg. Smetana ublaži izrazito grenkobo espressa, ne da bi ga razredčila, zato vsak požirek ponuja ravnovesje med značajem črnega kavnega napitka in sladkostjo sladice.",
+    preparation: "Za pripravo napitka espresso con panna najprej s pomočjo espresso aparata pripravimo porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), ki znese cca. 30 mL. Nato pa na vrh dodamo stepeno smetano, ki jo pripravimo s pomočjo aparata za stepanje.",
+    caffeine: 1.5,
+    alternativeNames: "Café viennois (Francija, Združeno kraljestvo), mini-einspänner (Dunaj, Avstrija).",
+    origin: "Dilema med Italijo in Dunajem, Avstrija, začetek 20. stoletja."
+},
+
+{
+    id: "einspänner",
+    name: "Einspänner",
+    category: "dessert",
+    cardImage: "images/einspanner.png",
+    detailImage: "images/einspanner_1.jpg",
+    description: "Einspänner (slo. enovprega) je tradicionalen dunajski kavni napitek, sestavljen iz espressa, prekritega z debelo plastjo stepene smetane. Tradicionalno se ga postreže v veliki stekleni skodelici. Gre za napitek, ki združuje izrazit okus črnega kavnega napitka in razkošno kremasto teksturo sladice. Zunaj Avstrije ga na jedilnikih pogosto najdemo pod imenom Vienna coffee. Napitka znese okoli 200 mL, njegova vsebnost kofeina pa se giblje med 95 mg in 125 mg. Einspänner bi naj bil prvotno namenjen kočijažem. Plast stepene smetane je namreč domnevno služila kot toplotna izolacija, saj je pomagala ohranjati temperaturo kave, stekleni ročaj pa je kočijažu omogočal, da je kozarec držal z eno roko, medtem ko je z drugo upravljal vajeti. Različica napitka, ki vključuje tudi žganje – pogosto rum, češnjev vinjak, konjak ali slivovica – je na Dunaju poznana kot fiaker (slo. kočija oz. kočijaž). Če zgolj obrnemo vrstni red dodajanja dveh komponent, pa dobimo napitek z imenom überstürzter neumann.",
+    preparation: "Einspänner pripravimo tako, da v skodelico s pomočjo espresso aparata pripravimo dva odmerka espressa oz. doppio (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), kar znese 60 mL, nato pa skodelico do vrha napolnimo s stepeno smetano, ki nadomesti mleko in sladkor. Smetano lahko po želji posujemo s čokoladnimi ostružki ali naribano čokolado.",
+    caffeine: {min: 2, max: 2.5},
+    alternativeNames: "Caffè Einspänner (nemško govoreče države), Vienna coffee (globalno).",
+    origin: "Dunaj, Avstrija, 19. stoletje."
+},
     
 ];
