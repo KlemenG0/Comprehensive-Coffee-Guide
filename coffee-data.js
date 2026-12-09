@@ -965,5 +965,18 @@ const coffees = [
     alternativeNames: "Caffè Einspänner (nemško govoreče države), Vienna coffee (globalno).",
     origin: "Dunaj, Avstrija, 19. stoletje."
 },
+
+{
+    id: "dalgona coffee",
+    name: "Dalgona coffee",
+    category: "dessert",
+    cardImage: "images/dalgona.jpg",
+    detailImage: "images/dalgona_1.jpg",
+    description: "Dalgona coffee je kitajski kavni napitek iz instant kavnega pripravka, sladkorja in vode, ki jih v enakih deležih (1:1:1) stepemo v gosto, penasto kremo, podobno moussu, ki lebdi na hladnem mleku. Kavna pena je gosta, z izrazitim grenko-sladkim okusom, z mešanjem pa se poveže z mlekom in ustvari sladek, kremast kavni napitek. Volumen napitka je običajno 300  mL z vsebnostjo kofeina od 105 mg do 190 mg. Postreže se vroč/mrzel v veliki skodelici. Večjo prepoznavnost je dosegel leta 2004, ko ga je avtor Leong Kam Hon ponudil hongkonškemu igralcu Chow Yun-fatu in njegovemu spremstvu, ki so obiskali kavarno. Igralčeva pohvala je pritegnila prve mednarodne obiskovalce, ki so začeli naročati tako imenovan Chow Yun-fat coffee. Leong svoj napitek na jedilniku imenuje shǒu dǎ kāfēi (手打咖啡), kar pomeni ročno stepen kavni napitek. Ime dalgona coffee je nastalo precej pozneje. Leta 2020 je južnokorejski igralec Jung Il-woo med obiskom iste kavarne v televizijski oddaji napitek primerjal s korejsko sladkarijo dalgona, ki ima značilen okus in videz karameliziranega sladkorja. Primerjava se je prijela in napitek je v Južni Koreji dobil novo ime in svetovno priljubljenost (predvsem med zaprtji zaradi pandemije covida-19). Za razliko od številnih kratkotrajnih spletnih trendov pa se je njegova priljubljenost ohranila tudi po koncu pandemije. Priprava je zelo sorodna indijski in pakistanski pripravi napitka phenti hui. Lahko bi rekli, da je dalgona coffee vizualni sorodnik greek frappé-ja.",
+    preparation: "Za pripravo napitka dalgona coffee v skupno posodo vnesemo enake količine instant kavnega pripravka, sladkorja in vroče vode (skupaj cca. 50 mL). Vse sestavine stepemo s pomočjo aparata za stepanje cca. 5 min, da nastane kavna pena. V veliko skodelico najprej nalij 250 mL mrzlega (ali vročega) mleka ter ga s pomočjo žlice prekrij s kavno peno. Po želji lahko napitek okrasimo s posipom instant kavnega pripravka, kakava, zdrobljenimi piškoti ali medom. Pred pitjem je treba napitek premešati.",
+    caffeine: {min: 2, max: 3.5},
+    alternativeNames: "Whipped coffee, quarantine coffee, frothy coffee, fluffy coffee, Macau-style coffee (angleško govoreče države).",
+    origin: "Makav, Kitajska, 1997."
+},
     
 ];
