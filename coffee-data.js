@@ -1009,7 +1009,7 @@ const coffees = [
     id: "babyccino",
     name: "Babyccino",
     category: "dessert",
-    cardImage: "images/babyccino.jpg",
+    cardImage: "images/babyccino.png",
     detailImage: "images/babyccino_1.jpg",
     description: "Babyccino je otroški napitek, sestavljen iz pene parjenega mleka, posute s kakavom, čokolado, cimetom ali penicami. Napitek je primeren za otroke, saj ne vsebuje kave (tj. kofeina). Postreže se ga vročega v majhni skodelici, saj ga običajno znese okoli 90 mL. Nastal je v devetdesetih letih prejšnjega stoletja. Čeprav priprava takšnih napitkov med baristi ni vedno najbolj priljubljena naloga, je babyccino postal stalnica marsikatere kavarne. Leta 2016 pa je bil izraz babyccino celo vključen v avstralski nacionalni slovar kot del kulturne dediščine njihove kavarniške scene.",
     preparation: "Priprava napitka babyccino vključuje eno komponento, kar je pena parjenega mleka. Pripravimo jo tako da toplo mleko segrejemo in kremasto prezračimo z vročo vodno paro. Vsebuje enakomerno velike mehurčke zraka in na splošno več zraka kot parjeno mleko in manj kot spenjeno mleko. Vskodelico je prenesemo cca. 90 mL. Vse skupaj na koncu še potrosimo s sladkim posipom kot sta na primer kakav in penice.",
