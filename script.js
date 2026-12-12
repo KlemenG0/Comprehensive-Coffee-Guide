@@ -137,7 +137,11 @@ function showCoffee(coffee) {
 
 if (typeof coffee.caffeine === "number") {
 
-    beans = createBeans(coffee.caffeine);
+    if (coffee.caffeine === 0) {
+        beans = "-";
+    } else {
+        beans = createBeans(coffee.caffeine);
+    }
 
 } else if (coffee.caffeine) {
 
