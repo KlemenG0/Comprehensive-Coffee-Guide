@@ -1017,5 +1017,18 @@ const coffees = [
     alternativeNames: "Bubaccino, albinoccino, fluffy (Avstralija in Nova Zelandija), steamer (Severna Amerika), baby chino, babycino, babychino (globalno).",
     origin: "Avstralija in Nova Zelandija, 10. desetletje 20. stoletja."
 },
+
+{
+    id: "irish coffee",
+    name: "Irish coffee",
+    category: "dessert",
+    cardImage: "images/irish.png",
+    detailImage: "images/irish_1.webp",
+    description: "Irish coffee je vroč koktajl iz kavnega napitka, irskega viskija in rjavega sladkorja, ki ga dopolnjuje rahlo stepena smetana. Običajen volumen napitka znaša cca. 200 mL, postreže pa se ga v majhni skodelici, ki vsebuje okoli 95 mg kofeina. Nastal je leta 1942 v kraju Foynes na Irskem, kjer ga je kuhar Joe Sheridan pripravil za ogrevanje premraženih potnikov transatlantskega leta, ki se je moral zaradi slabega vremena prekiniti in obrniti. Leta 1952 ga je sloviti lokal Buena Vista v San Franciscu predstavil ameriškemu občinstvu in pripomogel k njegovi svetovni prepoznavnosti. Posebnost napitka je način uživanja: vroč kavni napitek se pije skozi plast hladne smetane, ki mora ostati na površini in se ne sme vmešati v napitek. Da bi zagotovili pristnost in kakovost sestavin Irish coffee-ja, je irski nacionalni organ za standardizacijo NSAI leta 1988 izdal nacionalni standard I.S. 417, ki določa zahteve za pripravo napitka Irish coffee, a je bil najpozneje do leta 2020 razveljavljen. V Španiji Irish coffee (šp. café irlandés) včasih postrežejo v treh ločenih plasteh: na dnu je viski, nad njim kava, na vrhu pa smetana. Za pripravo takšne različice so na voljo tudi posebni pripomočki. V nekaterih barih jugovzhodne Azije pod imenom Irish coffee strežejo koktajl iz ohlajenega kavnega napitka in viskija, včasih tudi brez smetane.",
+    preparation: "Za pripravo Irish coffee-ja najprej na katerikoli način pripravimo filtrirano kavno osnovo. Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. Vanjo nato vlijemo irski viski in dodamo najmanj eno zvrhano čajno žličko rjavega sladkorja. Mešamo, dokler se sladkor popolnoma ne raztopi. Na koncu še previdno dolijemo gosto smetano, ki jo pripravimo s pomočjo aparata za stepanje, da se smetana ne vmeša in ostane nad tekočino.",
+    caffeine: 2,
+    alternativeNames: "Celtic coffee (Irska), Gaelic coffee, whiskey coffee, Irish whiskey coffee (globalno).",
+    origin: "Foynes, Limerick, Irska, 1942."
+},
     
 ];
