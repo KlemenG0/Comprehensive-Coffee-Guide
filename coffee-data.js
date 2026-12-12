@@ -983,7 +983,7 @@ const coffees = [
     id: "marocchino",
     name: "Marocchino",
     category: "dessert",
-    cardImage: "images/marocchino.jpg",
+    cardImage: "images/marocchino.png",
     detailImage: "images/marocchino_1.webp",
     description: "Marocchino je majhen italijanski kavni napitek, sestavljen iz espressa, kakava in mlečne pene v značilnih plasteh, ki ga postrežemo vročega v zelo majhnem steklenem kozarcu. Izvira iz Alessandrije na severu Italije. S prostornino približno 60 mL predstavlja priljubljeno popoldansko razvajanje z okusom čokolade, značilno za severnoitalijansko kavno kulturo. Marocchino, kot espresso, vsebuje cca. 64 mg kofeina. Lahko bi ga opisali kot mlajšega in »hitrejšega« sorodnika napitka bicerin – z izrazitim okusom espressa, ki ga dopolni ravno pravšnja količina kakava. Ime se navezuje na maroško usnje, s katerim so bili okrašeni trakovi na klobukih znamke Borsalino, katere klobučarja domači kraj je bila ravno Alessandrija. Če nekoliko povečamo delež mlečne pene v napitku dobimo različivo z imenom macchiatone.",
     preparation: "Za pripravo napitka marocchino najprej v zelo majhen stekleni kozarec posujemo kakav. Nato s pomočjo espresso aparata pripravimo porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), ki znese okoli 30 mL. Nato s penilnikom mleka pripravimo cca. 30 mL mlečne pene, s katero prekrijemo espresso. Na koncu napitek še malce posujemo s kakavom.",
