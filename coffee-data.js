@@ -945,7 +945,7 @@ const coffees = [
     name: "Espresso con panna",
     category: "dessert",
     cardImage: "images/espresso_con_panna.png",
-    detailImage: "images/Espresso_con_panna_1.jpg",
+    detailImage: "images/espresso_con_panna_1.jpg",
     description: "Espresso con panna (slo. kavni napitek s smetano) je odmerek espressa, prelit s približno enako količino hladne stepene smetane. Napitek, ki izvira iz italijanske in dunajske kavne tradicije, ima skupno prostornino približno 40 mL. Postreže se ga vročega v zelo majhni skodelici. Njegova vsebnost kofeina pa znaša cca. 64 mg. Smetana ublaži izrazito grenkobo espressa, ne da bi ga razredčila, zato vsak požirek ponuja ravnovesje med značajem črnega kavnega napitka in sladkostjo sladice.",
     preparation: "Za pripravo napitka espresso con panna najprej s pomočjo espresso aparata pripravimo porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), ki znese cca. 30 mL. Nato pa na vrh dodamo stepeno smetano, ki jo pripravimo s pomočjo aparata za stepanje.",
     caffeine: 1.5,
@@ -1011,11 +1011,11 @@ const coffees = [
     category: "dessert",
     cardImage: "images/babyccino.jpg",
     detailImage: "images/babyccino_1.jpg",
-    description: "Bicerin je večplasten italijanski kavni napitek iz vroče čokolade (ganaš), espressa in hladne smetane, ki ga tradicionalno postrežejo v kavarni Caffè Al Bicerin v Torinu, ustanovljeni leta 1763. Napitek postrežejo vroč v ločenih plasteh v majhni skodelici. Pije se ga plast po plast. Običajen volumen napitka znaša 150 mL, vsebnost kofeina pa cca. 64 mg. Njegov izvor sega v 18. stoletje, ko se je razvil iz napitka bavareisa, priljubljene kombinacije kave, čokolade, mleka in sladkorja. Bicerin danes pogosto omenjajo tudi kot enega od predhodnikov sodobnega napitka mocha. Ime bicerin v piemontskem narečju pomeni majhen kozarec in se nanaša na posodo, v kateri napitek tradicionalno postrežejo. Družinska destilarna Vincenzi iz Torina pod istim imenom proizvaja tudi čokoladno-lešnikov liker.",
-    preparation: "Za pripravo napitka bicerin moramo pripraviti tri plasti. Spodnja plast je ganaš, ki ga pripravimo tako da majhnem ognju segrevamo zmes nasekljane čokolade in smetane (masno razmerje med njima 1:1), dokler ne dobimo gladke, goste snovi. V skodelico jo prelijemo cca. 50 mL. Nato s pomočjo espresso aparata pripravimo dvojni espresso oz. doppio (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), ki znese okoli 60 mL. To je druga plast napitka. Za zadnjo (zgornjo) plast pa s pomočjo aparata za stepanje pripravimo rahlo stepeno smetano in s cca. 50 mL le-te previdno prekrijemo prvi dve plasti. Sloji morajo ostati izraziti.",
-    caffeine: 1.5,
-    alternativeNames: "-",
-    origin: "Torino, Piemont, Italija, 1763."
+    description: "",
+    preparation: "",
+    caffeine: ,
+    alternativeNames: "",
+    origin: ""
 },
     
 ];
