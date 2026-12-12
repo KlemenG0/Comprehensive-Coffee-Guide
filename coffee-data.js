@@ -991,5 +991,18 @@ const coffees = [
     alternativeNames: "Espressino (Apulija, Italija), vetrino (Kampanija, Italija), venezia (Reggio Calabria).",
     origin: "Alessandrija, Italija, sredina 20. stoletja."
 },
+
+{
+    id: "bicerin",
+    name: "Bicerin",
+    category: "dessert",
+    cardImage: "images/bicerin.png",
+    detailImage: "images/bicerin_1.webp",
+    description: "Bicerin je večplasten italijanski kavni napitek iz vroče čokolade (ganaš), espressa in hladne smetane, ki ga tradicionalno postrežejo v kavarni Caffè Al Bicerin v Torinu, ustanovljeni leta 1763. Napitek postrežejo vroč v ločenih plasteh v majhni skodelici. Pije se ga plast po plast. Običajen volumen napitka znaša 150 mL, vsebnost kofeina pa cca. 64 mg. Njegov izvor sega v 18. stoletje, ko se je razvil iz napitka bavareisa, priljubljene kombinacije kave, čokolade, mleka in sladkorja. Bicerin danes pogosto omenjajo tudi kot enega od predhodnikov sodobnega napitka mocha. Ime bicerin v piemontskem narečju pomeni majhen kozarec in se nanaša na posodo, v kateri napitek tradicionalno postrežejo. Družinska destilarna Vincenzi iz Torina pod istim imenom proizvaja tudi čokoladno-lešnikov liker.",
+    preparation: "Za pripravo napitka bicerin moramo pripraviti tri plasti. Spodnja plast je ganaš, ki ga pripravimo tako da majhnem ognju segrevamo zmes nasekljane čokolade in smetane (masno razmerje med njima 1:1), dokler ne dobimo gladke, goste snovi. V skodelico jo prelijemo cca. 50 mL. Nato s pomočjo espresso aparata pripravimo dvojni espresso oz. doppio (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), ki znese okoli 60 mL. To je druga plast napitka. Za zadnjo (zgornjo) plast pa s pomočjo aparata za stepanje pripravimo rahlo stepeno smetano in s cca. 50 mL le-te previdno prekrijemo prvi dve plasti. Sloji morajo ostati izraziti.",
+    caffeine: 1.5,
+    alternativeNames: "-",
+    origin: "Torino, Piemont, Italija, 1763."
+},
     
 ];
