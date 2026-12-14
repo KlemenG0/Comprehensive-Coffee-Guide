@@ -1021,7 +1021,7 @@ const coffees = [
 {
     id: "irish coffee",
     name: "Irish coffee",
-    category: "dessert",
+    category: "alcohol",
     cardImage: "images/irish.jpg",
     detailImage: "images/irish_1.webp",
     description: "Irish coffee je vroč koktajl iz kavnega napitka, irskega viskija in rjavega sladkorja, ki ga dopolnjuje rahlo stepena smetana. Običajen volumen napitka znaša cca. 200 mL, postreže pa se ga v majhni skodelici, ki vsebuje okoli 95 mg kofeina. Nastal je leta 1942 v kraju Foynes na Irskem, kjer ga je kuhar Joe Sheridan pripravil za ogrevanje premraženih potnikov transatlantskega leta, ki se je moral zaradi slabega vremena prekiniti in obrniti. Leta 1952 ga je sloviti lokal Buena Vista v San Franciscu predstavil ameriškemu občinstvu in pripomogel k njegovi svetovni prepoznavnosti. Posebnost napitka je način uživanja: vroč kavni napitek se pije skozi plast hladne smetane, ki mora ostati na površini in se ne sme vmešati v napitek. Da bi zagotovili pristnost in kakovost sestavin Irish coffee-ja, je irski nacionalni organ za standardizacijo NSAI leta 1988 izdal nacionalni standard I.S. 417, ki določa zahteve za pripravo napitka Irish coffee, a je bil najpozneje do leta 2020 razveljavljen. V Španiji Irish coffee (šp. café irlandés) včasih postrežejo v treh ločenih plasteh: na dnu je viski, nad njim kava, na vrhu pa smetana. Za pripravo takšne različice so na voljo tudi posebni pripomočki. V nekaterih barih jugovzhodne Azije pod imenom Irish coffee strežejo koktajl iz ohlajenega kavnega napitka in viskija, včasih tudi brez smetane.",
