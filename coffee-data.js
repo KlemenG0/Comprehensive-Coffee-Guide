@@ -1030,5 +1030,18 @@ const coffees = [
     alternativeNames: "Celtic coffee (Irska), Gaelic coffee, whiskey coffee, Irish whiskey coffee (globalno).",
     origin: "Foynes, Limerick, Irska, 1942."
 },
+
+{
+    id: "espresso martini",
+    name: "Espresso martini",
+    category: "alcohol",
+    cardImage: "images/espresso_martini.jpg",
+    detailImage: "images/espresso_martini_1.jpg",
+    description: "Espresso martini je hladen koktajl iz vodke, espressa in kavnega likerja, ki ga pripravimo s stresanjem v koktajlskem stresalniku. Stresanje poskrbi za gosto plast pene na površini, tradicionalno pa ga okrasimo s tremi kavnimi zrni, ki simbolizirajo zdravje, bogastvo in srečo. Postreže se ga mrzlega v značilnem koničnem kozarcu, običajno ob večerji, saj združuje značilnosti sladice in poživljajočega kavnega napitka. Espresso martini-ja znese cca. 120 mL, kozarev pa vsebuje med 64 mg in 128 mg kofeina. Leta 1983 naj bi ga na željo mlade ženske v londonskem baru Soho Brasserie ustvaril natakar Dick Bradsell. Stranka je želela namreč napitek, ki bi jo najprej prebudil, nato pa omamil. Kljub svojemu imenu espresso martini ne vsebuje ne gina ne vermuta, zato tehnično gledano ne gre za pravi martini. Kljub temu je v dvajsetih letih 21. stoletja doživel izjemno vrnitev med priljubljene koktajle. Do leta 2024 se je v ameriških barih povzpel na tretje mesto najbolje prodajanih koktajlov. Klasični recept za espresso martini-ja dopušča tudi različne izpeljanke z dodatkom drugih sestavin, ki drastično spremenijo njegov okus. Z dodatkom likerja Cointreau in čokoladnega preliva nastane različica z imenom chocolate orange espresso martini, ki združuje okuse kave, čokolade in pomaranče. Mocha martini nastane, če namesto polovice količine vodke uporabimo enako količino čokoladnega likerja, dočim espresso rumtini dobimo ob zamenjavi vodke z rumom. Z dodatkom sirupa iz penic pa lahko pripravimo različico toasted marshmallow espresso martini, ki napitku doda značilno sladkobo in aromo popečenih penic.",
+    preparation: "Za pripravo napitka espresso martini najprej s pomočjo espresso aparata pripravimo porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), kar znese cca. 30 mL. V koktajlski stresalnik z dodanim ledom dodamo espresso, okoli 30 mL kavnega likerja in cca. 60 mL vodke ter dobro 20 sekund pretresemo. Nastali napitek precedimo v predhodno ohlajen konični kozarec. Tradicionalno na vrh napitka položimo še tri kavna zrna.",
+    caffeine: {min: 1.5, max: 2.5},
+    alternativeNames: "Java martini (Severna Amerika), pharmaceutical stimulant (izvirno ime, Združeno kraljestvo), vodka espresso (Združeno kraljestvo), coffee martini, barista martini (globalno).",
+    origin: "London, Združeno kraljestvo, 1983."
+},
     
 ];
