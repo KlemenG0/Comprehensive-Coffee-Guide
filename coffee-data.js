@@ -1043,5 +1043,18 @@ const coffees = [
     alternativeNames: "Java martini (Severna Amerika), pharmaceutical stimulant (izvirno ime, Združeno kraljestvo), vodka espresso (Združeno kraljestvo), coffee martini, barista martini (globalno).",
     origin: "London, Združeno kraljestvo, 1983."
 },
-    
+
+{
+    id: "carajillo",
+    name: "Carajillo",
+    category: "alcohol",
+    cardImage: "images/carajillo.jpg",
+    detailImage: "images/carajillo_1.jpg",
+    description: "Carajillo je španski kavni napitek, ki združuje espresso in žgano pijačo. V Španiji ga tradicionalno postrežejo vročega v majhnem kozarcu, z dodatkom žganja (ruma ali vinjaka), medtem ko se je v Mehiki uveljavila sodobnejša različica, pri kateri espresso pretresejo z likerjem in ga pogosto postrežejo z ledom. V Kolumbiji in Venezueli ga pripravljajo z vinjakom, na Kubi z rumom, v Mehiki pa z mezcalom ali kavnim likerjem, kot so Kahlúa, Tía María in Licor 43. Recepti se lahko dodatno razlikujejo tudi po uporabi začimb, na primer cimeta, ali aromatičnih dodatkov, kot je limonin olupek. Običajen volumen napitka znaša cca. 90 mL, vsebnost kofeina pa okoli 64 mg. Glede na eno izmed razlag ime izvira iz besede coraje, ki pomeni pogum in naj bi bila povezana z vojaki, ki so si s takšnim napitkom vlivali pogum. Jezikovni viri pa ime povezujejo z manjšalnico bolj grobe španske besede carajo. Ne glede na izvor imena je carajillo kratek, izrazito aromatičen napitek, v katerem se prepletata okus kave in značaj izbrane žgane pijače, brez dodatka mleka. V Španiji je carajillo tradicionalen jutranji napitek, ki ga pogosto uživajo delavci ob zajtrku, medtem ko ga v Mehiki v različici z likerjem Licor 43 običajno postrežejo po večerji kot digestiv. Carajillo de Castellón pa je verzija napitka s segretim/flambiranim likerjem, sladkorjem, olupkom citrusa, kavno komponento in par celimi kavnimi zrni.",
+    preparation: "Za pripravo napitka carajillo po španskem načinu najprej v majhen kozarec nalijemo okoli 30 mL ruma ali vinjaka. Nato pripravimo kavno osnovo, ki je na kakršenkoli način pripravljen filtriran kavni napitek (espresso, drip coffee ipd.). Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. Kavne osnove potrebujemo cca. 60 mL, prilijemo jo k izbranemu žganju.",
+    caffeine: 1.5,
+    alternativeNames: "Cigaló (Katalonija, Španija), café carajillo (globalno).",
+    origin: "Dilema med Španijo in Kubo, 19. stoletje."
+},
+
 ];
