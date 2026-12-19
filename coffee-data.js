@@ -1045,16 +1045,16 @@ const coffees = [
 },
 
 {
-    id: "carajillo",
-    name: "Carajillo",
+    id: "caffè corretto ",
+    name: "Caffè corretto",
     category: "alcohol",
-    cardImage: "images/carajillo.png",
-    detailImage: "images/carajillo_1.webp",
-    description: "Carajillo je španski kavni napitek, ki združuje espresso in žgano pijačo. V Španiji ga tradicionalno postrežejo vročega v majhnem kozarcu, z dodatkom žganja (ruma ali vinjaka), medtem ko se je v Mehiki uveljavila sodobnejša različica, pri kateri espresso pretresejo z likerjem in ga pogosto postrežejo z ledom. V Kolumbiji in Venezueli ga pripravljajo z vinjakom, na Kubi z rumom, v Mehiki pa z mezcalom ali kavnim likerjem, kot so Kahlúa, Tía María in Licor 43. Recepti se lahko dodatno razlikujejo tudi po uporabi začimb, na primer cimeta, ali aromatičnih dodatkov, kot je limonin olupek. Običajen volumen napitka znaša cca. 90 mL, vsebnost kofeina pa okoli 64 mg. Glede na eno izmed razlag ime izvira iz besede coraje, ki pomeni pogum in naj bi bila povezana z vojaki, ki so si s takšnim napitkom vlivali pogum. Jezikovni viri pa ime povezujejo z manjšalnico bolj grobe španske besede carajo. Ne glede na izvor imena je carajillo kratek, izrazito aromatičen napitek, v katerem se prepletata okus kave in značaj izbrane žgane pijače, brez dodatka mleka. V Španiji je carajillo tradicionalen jutranji napitek, ki ga pogosto uživajo delavci ob zajtrku, medtem ko ga v Mehiki v različici z likerjem Licor 43 običajno postrežejo po večerji kot digestiv. Carajillo de Castellón pa je verzija napitka s segretim/flambiranim likerjem, sladkorjem, olupkom citrusa, kavno komponento in par celimi kavnimi zrni.",
-    preparation: "Za pripravo napitka carajillo po španskem načinu najprej v majhen kozarec nalijemo okoli 30 mL ruma ali vinjaka. Nato pripravimo kavno osnovo, ki je na kakršenkoli način pripravljen filtriran kavni napitek (espresso, drip coffee ipd.). Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. Kavne osnove potrebujemo cca. 60 mL, prilijemo jo k izbranemu žganju.",
+    cardImage: "images/corretto.png",
+    detailImage: "images/corretto_1.jpg",
+    description: "Caffè corretto je italijanski napitek espresso, ki mu dodamo majhno količino žgane pijače, najpogosteje grappe (tropinovec), sambuke (janežev liker) ali vinjaka. Postrežemo ga vročega v zelo majhni skodelici. S prostornino približno 40 mL spada med najmanjše in najbolj preproste kavne napitke z alkoholom. Njegova vsebnost kofeina je okoli 64 mg. Ime corretto v italijanščini pomeni popravljeno, saj naj bi dodatek žgane pijače izboljšal oziroma dopolnil okus espressa. Zgodovinarka Diana Garvin je predstavila domnevo, da bi lahko potreba po »popravljanju« kave izvirala iz obdobja fašistične Italije. Zaradi carin in gospodarskih sankcij je bila kava dražja, zato so jo pogosto nadomeščali z ječmenovimi in cikorijinimi nadomestki. Dodatek alkohola naj bi pomagal prikriti oziroma izboljšati okus teh nadomestkov. V italijanski deželi Benečiji je jutranji caffè corretto povsem običajen pojav. Z njim je povezana tudi posebna navada, imenovana resentin oz. rasentin: ko popijejo espresso, v prazno skodelico vlijejo še malo grappe, z njo izperejo preostanek kave in vse skupaj popijejo. Pri naročanju napitka lahko izberemo s katero žgano pijačo naj nam ga pripravijo. Če bi v Italiji želeli naročiti caffè corretto narejen z grappo, bi rekli caffè corretto alla grappa.",
+    preparation: "Priprava napitka caffè corretto je enostavna. Naj prej s pomočjo espresso aparata pripravimo eno porcijo espressa (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg), ki znese okoli 30 mL. Nato pa prilijemo že cca. 10 mL izbrane žgane pijače.",
     caffeine: 1.5,
-    alternativeNames: "Cigaló (Katalonija, Španija), café carajillo (globalno).",
-    origin: "Dilema med Španijo in Kubo, 19. stoletje."
-},
+    alternativeNames: "Espresso corretto, corretto (globalno).",
+    origin: "Italija, 4. desetletje, 20. stoletja."
+},   
 
 ];
