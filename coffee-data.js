@@ -1095,5 +1095,18 @@ const coffees = [
     alternativeNames: "Pharisaer, pharisee coffee (angleško govoreče države).",
     origin: "Polotok Nordstrand, Nemčija, 1870."
 },   
+
+{
+    id: "karsk",
+    name: "Karsk",
+    category: "alcohol",
+    cardImage: "images/karsk.jpg",
+    detailImage: "images/karsk_1.jpg",
+    description: "Karsk je tradicionalni skandinavski ljudski napitek iz šibkejše kuhane kavne osnove, ki ji dodajo žganje moonshine (generični izraz za žganje, ki je pridelano ilegalno, v mesečini. Iz tega izvira tudi njegovo ime – moonshine slo. mesečina) ali vodko. Najbolj je značilen za norveško pokrajino Trøndelag. Gre za eno najslabše varovanih lokalnih skrivnosti, isti napitek je namreč na drugi strani meje na Švedskem znan pod imenom kask. Ime karsk izhaja iz staronordijskega pridevnika karskr, ki pomeni zdrav, čil ali živahen. Z njegovo pripravo je povezan tudi zanimiv ljudski običaj: v skodelico najprej položijo kovanec, nato prilivajo kavo, dokler kovanec ne izgine izpred oči, zatem pa dodajajo alkohol, dokler se ponovno ne pokaže. Gre za zabavno ljudsko izročilo, čeprav se v skodelici z ravnim dnom kovanec zaradi loma svetlobe dejansko nikoli ne prikaže nazaj. Napitek se postreže vroč v majhni skodelici, saj ga običajno znese 200 mL. Njegova vsebnost kofeina pa se giblje med 60 mg in 95 mg na skodelico. Mnogo skandinavskih držav pozna ta napitek pod svojim imenom z manjšimi variacijami glede uporabljenega žganja in dodatka sladkorja (npr. kaffedoktor in rotar) ali morebitnega dodatka stepene smetane (predvsem v angleško govorečih državah – Russian coffee). Na Švedskem na primer poznajo kask, kaffeekask ali kaffegök pri katerem se uporabi brännvin (žganje iz krompirja ali žit), na Danskem pa kaffepunch, kjer se doda akvavit (žganje iz krompirja ali žit).",
+    preparation: "Priprava karsk-a sestoji iz dodatka dveh komponent – kavne in žgane. Za začetek v skodelico nalijemo okoli 100 mL kavne komponente, ki je na katerikoli način pripravljen filtriran kavni napitek (drip coffee, pour-over ipd.). Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. Nato pa še dodamo 100 mL druge – žgane – komponente, tradicionalno moonshine in karsk je gotov.",
+    caffeine: {min: 1.5, max: 2},
+    alternativeNames: "Knikt (Oppland, Norveška), kaffedoktor (Hedmark, Norveška), rotar (severna Norveška), kask, kaffeekask, kaffegök (Švedska), kaffeplörö, kaffeblörö (Finska), kaffepunch (Finska), Russian coffee (angleško govoreče države).",
+    origin: "Bohuslän, Švedska, začetek 19. stoletja."
+},   
     
 ];
