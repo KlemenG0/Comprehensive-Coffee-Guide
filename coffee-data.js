@@ -1080,7 +1080,20 @@ const coffees = [
     preparation: "Za Rüdesheimer kaffee najprej s pomočjo aparata za stepanje pripravimo stepeno smetano, ki ji umešamo malo vanilijinega sladkorja. Nato v tradicionalno majhno skodelico položimo okoli tri kocke sladkorja in jih prelijemo s 40 mL rahlo segretega vinjaka (Asbach Uralt). Mešanico z vžigalnikom ali vžigalico prižgemo in par minut počasi mešamo, da se sladkor raztopi. Temu postopku pravimo flambiranje. Sledi dodatek cca. 110 mL vroče kavne komponente, ki je na katerikoli način pripravljen filtriran kavni napitek (drip coffee, french press ipd.). Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. S prilivanjem kave tudi pogasimo plamen. Na vrh položimo okoli 50 mL vanilijine stepene smetane ter jo posujemo s čokoladnimi ostružki.",
     caffeine: 1.5,
     alternativeNames: "Rüdesheim coffee (globalno).",
-    origin: "1957, Rüdesheim ob Renu, Nemčija."
+    origin: "Rüdesheim ob Renu, Nemčija, 1957."
+},   
+
+{
+    id: "pharisäer",
+    name: "Pharisäer",
+    category: "alcohol",
+    cardImage: "images/pharisaer.jpg",
+    detailImage: "images/pharisaer_1.jpg",
+    description: "Pharisäer je severnonemška (polotok Nordstrand) kavna specialiteta, sestavljena iz sladkane vroče kavne osnove in temnega ruma, ki ju prekriva debela plast stepene smetane. Volumsko razmerje med komponentami je približno 4:1:1 (kavna komponenta proti rumu proti smetani). Postrežejo ga vročega, tradicionalno brez mešanja v veliki skodelici. Prav tako – brez mešanja – naj bi se ga tudi uživalo. V nekaterih gostinskih lokalih velja celo nepisano pravilo, da mora tisti, ki napitek premeša, plačati pijačo za celotno družbo. Volumen napitka po navadi znaša okoli 250 mL, vsebnost kofeina na skodelico pa cca. 95 mg. Po legendi naj bi napitek nastal v 70. letih 19. stoletja, ko so smetano uporabljali za prikrivanje vonja po rumu pred pastorjem Georgom Bleyerjem, ki je nasprotoval uživanju alkohola. Pravilo, da se napitka ne sme mešati, se je ohranilo do danes – če namreč premešamo smetano, se razkrije skrivnost, ki se skriva pod njo. Svoje ime bi pharisäer naj dobil po človeku, ki pastorja ni uspel pretentati. Ogorčen pastor je ob odkritju alkohola namreč vzkliknil: »Farizej!« (nem. pharisäer). Zgodbo o nastanku napitka je leta 1990 v pesmi z naslovom Pharisäer predstavila tudi severnonemška glasbena skupina Godewind. Pesem je izšla na istoimenskem albumu. Leta 1981 je okrožno sodišče v Flensburgu obravnavalo nenavaden spor med gostom in gostincem iz zvezne dežele Schleswig-Holstein. Gost je namreč trdil, da dva pharisäer-ja, pripravljena z zgolj 20 mL ruma na porcijo, ne ustrezata pričakovanemu standardu napitka. Po degustaciji različnih različic je sodnik sklenil, da je pharisäer s tako majhno količino ruma »medel in brez izrazitega okusa« ter ne ustreza opisu krepkega napitka z »obilnim dodatkom ruma«, ki naj bi pogrel telo in duha. Ker je gostinec zavrnil možnost, da bi napitek popravil, je gost dobil pravico do znižanja računa za sedem nemških mark. To je bila cena dveh neustrezno pripravljenih napitkov. Tožba gostinca je bila zavrnjena.",
+    preparation: "Za pripravo napitka pharisäer v izbrano skodelico najprej dodamo sladkor in cca. 45 mL temnega ruma ter mešamo, dokler se sladkor popolnoma ne raztopi. Nato dolijemo okoli 170 mL kavne komponente, ki je na katerikoli način pripravljen filtriran kavni napitek (drip coffee, pour-over ipd.). Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. Na koncu na vrh položimo še stepeno smetano, pripravljeno s pomočjo aparata za stepanje. Napitek postrežemo brez mešanja.",
+    caffeine: 2,
+    alternativeNames: "Pharisaer, pharisee coffee (angleško govoreče države).",
+    origin: "Polotok Nordstrand, Nemčija, 1870."
 },   
     
 ];
