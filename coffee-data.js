@@ -1115,11 +1115,11 @@ const coffees = [
     category: "alcohol",
     cardImage: "images/royale.jpg",
     detailImage: "images/royale_1.webp",
-    description: "",
-    preparation: "",
-    caffeine: ,
-    alternativeNames: "",
-    origin: ""
+    description: "Café royale je kavni napitek s konjakom, ki ga zaključijo s flambirano kocko sladkorja. Kocko položijo na posebno žličko nad skodelico, jo prelijejo s konjakom in prižgejo. Ne vsebuje smetane ali likerja – le črno kavno osnovo, konjak in kratek, spektakularen plamen. Je nekoliko preprostejša alternativa Rüdesheimer kaffee-ju, saj ponuja podoben učinek flambiranja, vendar z manj zapleteno pripravo. Postreže se vroč v majhni skodelici. Običajen volumen napitka znaša okoli 200 mL, vsebnost kofeina pa cca. 95 mg. Izvor napitka si lastita tako francosko kot ameriško izročilo, a neglede na to, njegov pravi izvor ostaja zavit v legende. Vsekakor pa velja za enega od zgodnjih predhodnikov celotne družine kavnih napitkov z likerji, pri katerih ima flambiranje tudi pomembno vizualno vlogo.",
+    preparation: "Za pripravo café royale-a najprej pripravimo okoli 160 mL kavne komponente, ki je na katerikoli način pripravljen filtriran kavni napitek (drip coffee, pour-over ipd.). Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. Za tem dodamo okoli 40 mL konjaka. Zadnji korak priprave pa je značilen za ta napitek. To je dodatek flambirane sladkorne kocke: kocko sladkorja položimo na kovinsko žličko, ki smo jo predhodno namočili v malo konjaka. Žličko držimo nad skodelico in sladkor previdno prižgemo. Ko se začne topiti in karamelizirati, počakamo, da plamen ugasne, nato pa vsebino žličke stresemo v kavo. Nežno premešamo in napitek takoj postrežemo. ",
+    caffeine: 2,
+    alternativeNames: "Coffee royal, café royal, cafe royal (globalno).",
+    origin: "Trilema med Francijo, Združenim kraljestvom in ZDA, 19. stoletje."
 },
     
 ];
