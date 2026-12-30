@@ -9,7 +9,7 @@ const coffees = [
     description: "Espresso je majhen, koncentriran, sirupasti kavni napitek z bogato kremo. Izraz espresso izvira iz italijanščine in pomeni »izstisnjen«. Italijanska beseda espresso se nanaša tudi na hitro pripravo in postrežbo posamezne porcije kave po naročilu, v nasprotju s počasnejšimi načini priprave, pri katerih se kava pogosto pripravlja vnaprej za več ljudi.Razmerje med fino mleto kavo in vodo je 1:2. Običajna količina napitka znaša med 25 mL in 30 mL, količina samega kofeina pa 64 mg. Napitek se postreže vroč, pogosto v majhni skodelici (demitasse). Okus espressa je odvisen od vrste kave, stopnje praženja, finosti mletja in samega postopka priprave. Pravilno pripravljen espresso ima praviloma polno telo, bogato teksturo in izrazit grenko-sladek okus. Na površini se oblikuje značilna plast kavne pene, imenovana crema, ki je običajno zlate do temno rjave barve. Napitek se je razvil v začetku 20. stoletja in danes predstavlja enega najpomembnejših temeljev sodobne kavne kulture. Leta 1901 je italijanski izumitelj Luigi Bezzera patentiral zasnovo enega prvih espresso aparatov. Njegov sistem je temeljil na uporabi parnega tlaka, ki je vročo vodo potisnil neposredno skozi mleto kavo v skodelico.",
     preparation: "Za pripravo espresso-ta uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Čas ekstrakcije je nekoliko krajši od 30 sekund. Tako pripravimo okoli 30 mL napitka.",
     caffeine: 1.5,
-    alternativeNames: "Un caffè (Italija), café solo (Španija), bica (Lizbona, Portugalska), cimbalino (Porto, Portugalska), café express (Francija).",
+    alternativeNames: "Un caffè, espresso normale (Italija), café solo (Španija), bica (Lizbona, Portugalska), cimbalino (Porto, Portugalska), café express (Francija).",
     origin: "Turin in Milan, Italija, konec 19. in začetek 20. stoletja."
 },
     
@@ -32,10 +32,10 @@ const coffees = [
     category: "espresso",
     cardImage: "images/lungo.png",
     detailImage: "images/lungo_1.png",
-    description: "Lungo je italijanski dolgi espresso, pripravljen z enako količino mlete kave kot espresso, vendar s približno dvakrat do trikrat več vode (razmerje kava:voda približno 1:3 do 1:4). Izraz lungo izvira iz italijanščine in pomeni dolg. Ponavadi je količina napitka od 50 mL do 60 mL. Zaradi daljše ekstrakcije se razvije izrazitejša grenkoba in višja vsebnost kofeina kot pri espressu (med 75 mg in 90 mg). Napitek se postreže vroč, pogosto v zelo majhni skodelici.",
+    description: "Lungo je italijanski dolgi espresso, pripravljen z enako količino mlete kave kot espresso, vendar s približno dvakrat do trikrat več vode (razmerje kava:voda približno od 1:3 do 1:4). Napitek se postreže vroč, pogosto v zelo majhni skodelici. Izraz lungo izvira iz italijanščine in pomeni »dolg«. Po navadi je količina napitka od 50 mL do 60 mL. Zaradi daljše ekstrakcije, katere trajanje je odvisno od vrste oziroma sestave mešanice kavnih zrn, se razvije izrazitejša grenkoba in višja vsebnost kofeina kot pri espressu (med 75 mg in 90 mg). Ko se količina vode glede na običajni espresso povečuje ali zmanjšuje, se spreminja tudi sestava napitka. Različne aromatične in druge topne spojine v kavi se namreč izločajo z različno hitrostjo. Ristretto tako ni preprosto dvakrat intenzivnejši od običajnega espressa, prav tako lungo ni zgolj dvakrat manj intenziven.",
     preparation: "Za pripravo lungo-ta uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Ekstrakcija traja okoli eno minuto. Tako pripravimo okoli 60 mL napitka.",
     caffeine: 1.5,
-    alternativeNames: "Café allongé (Francija, Kanada), long shot (angleško govoreče države).",
+    alternativeNames: "Caffè lungo (Italija), café allongé (Francija, Kanada), long shot (angleško govoreče države).",
     origin: "Italija, začetek 20. stoletja."
 },
 
@@ -309,7 +309,7 @@ const coffees = [
     preparation: "Za pripravo napitka, najprej pripravimo sladkano kondenzirano mleko. Polnomastnemu mleku dodamo sladkor v razmerju od 1:2 do 1:3. Mešamo in počasi segrevamo, dokler ne izhlapi cca. 60 % vode. 30 mL sladkanega kondenziranega mleka nato prelijemo v kozarec in previdno (pogosto preko žlice) dolijemo eno porcijo espressa (30 mL), za katerega pripravo se uporablja espresso aparat (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija tekoče-trdno pri cca. 9 barg). Napitek mora ostati razslojen.",
     caffeine: 1.5,
     alternativeNames: "Café con leche condensada (Španija in Latinska Amerika).",
-    origin: "Španija, valencia, 6. desetletje 20. stoletja."
+    origin: "Valencija, Španija, 6. desetletje 20. stoletja."
 },
 
 {
