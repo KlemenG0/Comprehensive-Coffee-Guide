@@ -139,7 +139,7 @@ const coffees = [
     preparation: "Za pripravo osnove napitka caffè latte, ene (espresso, 30 mL) ali dveh porcij espresso-ta (doppio, 60 mL), uporabimo espresso aparat (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg). Prav tako z njim pogosto pripravimo cca. 240 mL parjenega mleka (toplo mleko, ki ga segrejemo in kremasto prezračimo z vročo vodno paro), s katere večino prekrijemo osnovo. Na koncu preostanek parjenega mleka s pomočjo penilnika mleka pretvorimo v mlečno peno in jo položimo čez napitek.",
     caffeine: {min: 1.5, max: 2.5},
     alternativeNames: "Caffellatte, caffelatte, caffè e latte (Italija), café crème (Paris, Francija), milchkaffee (Nemčija), latte (globalno).",
-    origin: "Italija, 17. stoletje (koncept). ZDA, začetek 20. stoletja (moderni recept)."
+    origin: "Italija, začetek 20. stoletja."
 },
 
 {
@@ -148,11 +148,11 @@ const coffees = [
     category: "milk",
     cardImage: "images/cappuccino.jpg",
     detailImage: "images/cappuccino_1.jpg",
-    description: "Cappuccino je italijanski kavni napitek na osnovi espresso-ta, pripravljen po klasičnem pravilu tretjin, tj. espresso, parjeno mleko in gosta mlečna pena v razmerju 1:1:1. Ime izvira iz dunajskega napitka kapuziner, pri katerem so kavni napitek in smetano prilagodili barvi oblačil kapucinskih menihov. Običajno se ga postreže od 150 mL do 180 mL. Gosta plast pene na vrhu ohranja napitek majhen, topel in uravnotežen. Je dvakrat manjši in ima izrazitejši okus kot Caffè latte. Vsebnost kofeina znaša 64 mg, postreže pa se ga vročega v veliki skodelici. V Italiji kapučino pijejo izključno dopoldne, naročanje tega napitka po kosilu ali večerji te tiho označi kot turista. Američani so razvili tudi »suho« (večji delež goste mlečne pene) ali »mokro« različico (večji delež parjenega mleka) cappuccina, pogosto večjo od 350 mL. V Italiji cappuccino pijejo izključno dopoldne, nikoli po kosilu. V Sloveniji pa je postal univerzalna pijača, od jutranje rutine do popoldanskega razvajanja.",
+    description: "Cappuccino je italijanski kavni napitek na osnovi espresso-ta, pripravljen po klasičnem pravilu tretjin, tj. espresso, parjeno mleko in gosta mlečna pena v razmerju 1:1:1. Ime izvira iz dunajskega napitka kapuziner, pri katerem so kavni napitek in smetano prilagodili barvi oblačil kapucinskih menihov Habsburške monarhije v 18. stoletju. Običajno se ga postreže od 150 mL do 180 mL. Gosta plast pene na vrhu ohranja napitek majhen, topel in uravnotežen. Je dvakrat manjši in ima izrazitejši okus kot Caffè latte. Vsebnost kofeina znaša 64 mg, postreže pa se ga vročega v veliki skodelici. V Italiji kapučino pijejo izključno dopoldne, naročanje tega napitka po kosilu ali večerji te tiho označi kot turista. Američani so razvili tudi »suho« (večji delež goste mlečne pene) ali »mokro« različico (večji delež parjenega mleka) cappuccina, pogosto večjo od 350 mL. V Italiji cappuccino pijejo izključno dopoldne, nikoli po kosilu. V Sloveniji pa je postal univerzalna pijača, od jutranje rutine do popoldanskega razvajanja.",
     preparation: "Za pripravo osnove napitka cappuccino, dveh porcij espresso-ta (doppio), kar znese 60 mL, uporabimo espresso aparat (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg). Prav tako z njim pogosto pripravimo parjeno mleko (toplo mleko, ki ga segrejemo in kremasto prezračimo z vročo vodno paro), okoli 60 mL, s katerim prekrijemo osnovo. Na koncu pa celotno tekočino prekrijemo še s 60 mL goste mlečne pene, ki jo pripravimo s penilnikom mleka.",
     caffeine: 1.5,
     alternativeNames: "-",
-    origin: "Avstrija, Habsburška monarhija, 18. stoletje (koncept). Italija, začetek 20. stoletja (moderni recept)."
+    origin: "Italija, začetek 20. stoletja."
 },
 
 {
@@ -174,7 +174,7 @@ const coffees = [
     category: "milk",
     cardImage: "images/cortado.jpg",
     detailImage: "images/cortado_1.jpg",
-    description: "Cortado je španski kavni napitek, pripravljen iz enakih deležev espresso-ta in parjenega mleka (1:1) ter postrežen vroč v majhnem kozarcu s prostornino približno 120 mL. Ime izhaja iz španskega glagola cortar, ki pomeni prerezati oziroma razredčiti. Mleko ublaži intenzivnost espresso-ta, ne da bi prekrilo njegov značilen okus. Vsebnost kofeina v napitku znaša od 64 mg do 128 mg. Kubanci so z dodatkom sladkorja prišli do svoje različice cortada z imenom cortadito, na Kanarskim otokih pa z dodatkom kondenziranega mleka do napitka poimenovanega leche y leche. V katalonščini se za opis napitka, pri katerem je espresso »razredčen« z mlekom, uporablja izraz tallat. Najbližji izraz v baskovščini je ebaki, v portugalščini pa pingado ali garoto. Na Češkem ga veriga kavarn Costa Coffee trži pod imenom corto classic. Poznamo pa tudi napitek z imenom gibraltar, ki je enak napitek kot cortado, vendar je postrežen v posebnem 135-mililitrskem kozarcu Libbey Gibraltar.",
+    description: "Cortado je španski kavni napitek, pripravljen iz enakih deležev espresso-ta in parjenega mleka (1:1) ter postrežen vroč v majhnem kozarcu s prostornino približno 120 mL. Ime izhaja iz španskega glagola cortar, ki pomeni prerezati oziroma razredčiti. Mleko ublaži intenzivnost espresso-ta, ne da bi prekrilo njegov značilen okus. Vsebnost kofeina v napitku znaša od 64 mg do 128 mg. Kubanci so z dodatkom sladkorja prišli do svoje različice cortada z imenom cortadito, na Kanarskim otokih pa z dodatkom kondenziranega mleka do napitka poimenovanega leche y leche. V katalonščini se za opis napitka, pri katerem je espresso razredčen z mlekom, uporablja izraz tallat. Najbližji izraz v baskovščini je ebaki, v portugalščini pa pingado ali garoto. Na Češkem ga veriga kavarn Costa Coffee trži pod imenom corto classic. Poznamo pa tudi napitek z imenom gibraltar, ki je enak napitek kot cortado, vendar je postrežen v posebnem 135-mililitrskem kozarcu Libbey Gibraltar.",
     preparation: "Za pripravo osnove napitka cortado, kar je ena (espresso, 30 mL) ali dve porciji espresso-ta (doppio, 60 mL), se uporablja espresso aparat (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg). Prav tako z njim pogosto pripravimo 30 mL ali 60 mL parjenega mleka (toplo mleko, ki ga segrejemo in kremasto prezračimo z vročo vodno paro), s katerim prekrijemo osnovo.",
     caffeine: {min: 1.5, max: 2.5},
     alternativeNames: "Gibraltar (San Francisco, ZDA), leche y leche (Kanarski otoki), tallat (Katalonija, Španija), ebaki (Baskija, Španija), pingado, garoto (Portugalska), corto classic (deli Češke) cortado coffee (angleško govoreče države).",
@@ -217,7 +217,7 @@ const coffees = [
     preparation: "Za pripravo napitka caffè mocha najprej v visok kozarec nalijemo čokoladni sirup ali staljeno čokolado (30 mL). Nato dodamo dve porciji espresso-ta (60 mL), ki ga pripravimo s pomočjo espresso aparata (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg) in premešamo. Na koncu dodamo še cca. 210 mL parjene mleka (toplo mleko, ki ga segrejemo in kremasto prezračimo z vročo vodno paro), ki ga ponavadi pripravimo s pomočjo espresso aparata.",
     caffeine: {min: 2, max: 2.5},
     alternativeNames: "Mocha, mocaccino, mochachino, mochaccino (globalno).",
-    origin: "Turin, Italija, 18. stoletje (koncept). ZDA, 20. stoletje (moderni recept)."
+    origin: "Evropa in ZDA, začetek 20. stoletja."
 },
 
 {
@@ -266,7 +266,7 @@ const coffees = [
     cardImage: "images/con_leche.jpg",
     detailImage: "images/con_leche_1.jpg",
     description: "Café con leche (slo. kavni napitek z mlekom) je klasičen španski in latinskoameriški napitek, pripravljen iz močnega napitka drip coffee ali espresso-ta in poparjenega mleka v razmerju 1:1. Pogosto je tudi sladkan. Poparjeno mleko napitku zagotavlja gladko in toplo teksturo brez mlečne pene, enako razmerje kavne komponente in mleka pa ustvari uravnotežen okus. Gre za preprost in nasiten zajtrkovalni napitek, popularen v Španiji, Latinski Ameriki in drugih diasporičnih latinskoameriških skupnostih. Običajno ga znese 200 mL, postreže pa se ga vročega v majhni skodelici. Vsebnost kofeina se giblje med 64 mg (v primeru, da uporabimo espresso) in 95 mg (v primeru, da uporabimo filtriran kavni napitek). Obstajata tudi dve različici napitka café con leche z imeni café con leche en vaso (slo. kavni napitek z mlekom v kozarcu) in café con leche de desayuno (slo. kavni napitek z mlekom za zajtrk –  večja količina napitka).",
-    preparation: "Za pripravo osnove napitka, dobre tri porcije espresso-ta (100 mL), uporabimo espresso aparat (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg). Prav tako z njim pogosto pripravimo poparjeno mleko (mleko, segreto do 83 °C), 100 mL, s katerim prekrijemo osnovo in premešamo.",
+    preparation: "Za pripravo osnove napitka café con leche, dobre tri porcije espresso-ta (100 mL), uporabimo espresso aparat (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg). Prav tako z njim pogosto pripravimo poparjeno mleko (mleko, segreto do 83 °C), 100 mL, s katerim prekrijemo osnovo in premešamo.",
     caffeine: {min: 1.5, max: 2},
     alternativeNames: "-",
     origin: "Španija, 17. stoletje (koncept). Španija, 20. stoletje (moderni recept)."
@@ -542,7 +542,7 @@ const coffees = [
     category: "cold",
     cardImage: "images/iced_americano.png",
     detailImage: "images/iced_americano_1.jpg",
-    description: "Iced Americano je kavni napitek iz espresso-ta, hladne vode in ledu – preprost način priprave, ki ga je Južna Koreja tako množično sprejela, da je danes postal skoraj njen kulturni simbol. Tradicionalno je črn, čist in brez sladkorja. Napitka ponavadi znese 480 mL, postreže pa se ga v velikem kozarcu. Vsebnost kofeina na porcijo se giblje okoli 128 mg. V Koreji ga naročajo skozi vse leto pod kratkim imenom ah-ah, tudi pri temperaturah okoli −10 °C. Korejski sleng dobro ponazarja to predanost z naslednjim izrazom: 얼죽아 (eoljuk-a). Kar lahko približno prevedemo kot: »raje zmrznem do smrti, kot da se odpovem svojemu iced americanu.«",
+    description: "Iced Americano je kavni napitek iz espresso-ta, hladne vode in ledu – preprost način priprave, ki ga je Južna Koreja tako množično sprejela, da je danes postal skoraj njen kulturni simbol. Tradicionalno je črn, čist in brez sladkorja. Napitka ponavadi znese 480 mL, postreže pa se ga v velikem kozarcu. Vsebnost kofeina na porcijo se giblje okoli 128 mg. V Koreji ga naročajo skozi vse leto pod kratkim imenom ah-ah, tudi pri temperaturah okoli −10 °C. Korejski sleng dobro ponazarja to predanost z naslednjim izrazom: 얼죽아 (eoljuk-a). Kar lahko približno prevedemo kot: »raje zmrznem do smrti, kot da se odpovem svojemu iced americano-tu.«",
     preparation: "Za napitek najprej s pomočjo espresso aparata pripravimo osnovo tj. dve porciji espresso-ta (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg), kar znese 60 mL (doppio). Nato pa se dolije cca. 420 mL mrzle vode ter doda led.",
     caffeine: 2.5,
     alternativeNames: "Ah-ah (Južna Koreja).",
@@ -932,7 +932,7 @@ const coffees = [
     category: "dessert",
     cardImage: "images/affogato.png",
     detailImage: "images/affogato_1.jpg",
-    description: "Affogato je italijanski kavni napitek oziroma sladica, ki nastane tako, da vroč espresso prelijemo čez kepico gelata z okusom fior di latte ali vanilije. Ime v italijanščini pomeni »utopljen«, kar slikovito opisuje, kaj se zgodi s sladoledom, ko ga prelijemo s kavo. V njem se prepletajo vroče in hladno, grenko in sladko. Običajen volumen napitka znaša cca. 120 mL, vsebnost kofeina pa okoli 64 mg. Postreže se vroč (kavna komponenta je vroča) v majhni skodelici. Če napitku dodamo malo likerja Kahlúa (kavni liker), grappa (italijanski tropinovec) ali amaretto (italijanski liker iz mareličnih koščic, grenkih mandljev, breskovih koščic ali mandljev, odvisno od proizvajalca), nastane napitek affogato corretto. Pri različici afragato pa sta združena karamelni espresso in vanilijev sladoled.",
+    description: "Affogato je italijanski kavni napitek oziroma sladica, ki nastane tako, da vroč espresso prelijemo čez kepico gelata z okusom fior di latte ali vanilije. Ime v italijanščini pomeni utopljen, kar slikovito opisuje, kaj se zgodi s sladoledom, ko ga prelijemo s kavo. V njem se prepletajo vroče in hladno, grenko in sladko. Običajen volumen napitka znaša cca. 120 mL, vsebnost kofeina pa okoli 64 mg. Postreže se vroč (kavna komponenta je vroča) v majhni skodelici. Če napitku dodamo malo likerja Kahlúa (kavni liker), grappa (italijanski tropinovec) ali amaretto (italijanski liker iz mareličnih koščic, grenkih mandljev, breskovih koščic ali mandljev, odvisno od proizvajalca), nastane napitek affogato corretto. Pri različici afragato pa sta združena karamelni espresso in vanilijev sladoled.",
     preparation: "Za pripravo napitka affogato s pomočjo espresso aparata pripravimo dve porciji espresso-ta (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg), kar znese okoli 60 mL. Vanj za na konec odmerimo še kepico fior di latte ali vanilijevega gelata.",
     caffeine: 1.5,
     alternativeNames: "Affogato al caffè, caffè affogato (Italija).",
