@@ -6,8 +6,8 @@ const coffees = [
     category: "espresso",
     cardImage: "images/espresso.png",
     detailImage: "images/espresso_1.jpg",
-    description: "Espresso je majhen, koncentriran, sirupasti kavni napitek z bogato kremo. Izraz espresso izvira iz italijanščine in pomeni izstisnjen. Razmerje med fino mleto kavo in vodo je 1:2. Običajna količina napitka znaša med 25 mL in 30 mL, količina samega kofeina pa 64 mg. Napitek se postreže vroč, pogosto v zelo majhni skodelici.",
-    preparation: "Za pripravo se uporablja espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Čas ekstrakcije za 30 mL napitka je nekoliko krajši od 30 sekund.",
+    description: "Espresso je majhen, koncentriran, sirupasti kavni napitek z bogato kremo. Izraz espresso izvira iz italijanščine in pomeni »izstisnjen«. Italijanska beseda espresso se nanaša tudi na hitro pripravo in postrežbo posamezne porcije kave po naročilu, v nasprotju s počasnejšimi načini priprave, pri katerih se kava pogosto pripravlja vnaprej za več ljudi.Razmerje med fino mleto kavo in vodo je 1:2. Običajna količina napitka znaša med 25 mL in 30 mL, količina samega kofeina pa 64 mg. Napitek se postreže vroč, pogosto v majhni skodelici (demitasse). Okus espressa je odvisen od vrste kave, stopnje praženja, finosti mletja in samega postopka priprave. Pravilno pripravljen espresso ima praviloma polno telo, bogato teksturo in izrazit grenko-sladek okus. Na površini se oblikuje značilna plast kavne pene, imenovana crema, ki je običajno zlate do temno rjave barve. Napitek se je razvil v začetku 20. stoletja in danes predstavlja enega najpomembnejših temeljev sodobne kavne kulture. Leta 1901 je italijanski izumitelj Luigi Bezzera patentiral zasnovo enega prvih espresso aparatov. Njegov sistem je temeljil na uporabi parnega tlaka, ki je vročo vodo potisnil neposredno skozi mleto kavo v skodelico.",
+    preparation: "Za pripravo espresso-ta uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Čas ekstrakcije je nekoliko krajši od 30 sekund. Tako pripravimo okoli 30 mL napitka.",
     caffeine: 1.5,
     alternativeNames: "Un caffè (Italija), café solo (Španija), bica (Lizbona, Portugalska), cimbalino (Porto, Portugalska), café express (Francija).",
     origin: "Turin in Milan, Italija, konec 19. in začetek 20. stoletja."
@@ -20,9 +20,9 @@ const coffees = [
     cardImage: "images/ristretto.png",
     detailImage: "images/ristretto_1.jpg",
     description: "Ristretto je majhen (manjši kot espresso), koncentriran, sirupasti kavni napitek z bogato kremo. Izraz ristretto izvira iz italijanščine in pomeni skrajšan oz. omejen. Ristretto je torej »omejena« italijanska različica espressa, pripravljena z enako količino mlete kave, vendar s približno dvakrat manj vode (razmerje kava:voda je od 1:1 do 1:1,5), kar znese približno 20 mL napitka. Zaradi krajše ekstrakcije je okus slajši, bolj sirupast in intenzivnejši. Kljub slovesu in mišljenju, da je močnejši od espressa (višja koncentracija kot neposredna posledica manjše količine vode in enake količine kave), prav zaradi manjše količine vode vsebuje nekoliko manj kofeina kot običajen espresso (zaradi zgodnejšega padca koncentracijskega gradienta med kavo in vodo, hitrost difuzije med ekstrakcijo hitreje pade. Svoj prispevek k temu doda tudi krajši ekstrakcijski čas). Njegova moč torej izvira iz večje intenzivnosti okusa (večje koncentracije kofeina), ki zamaskira nekoliko nižjo količino kofeina. Količina samega kofeina znaša od 55 mg do 60 mg. Napitek se postreže vroč, pogosto v zelo majhni skodelici.",
-    preparation: "Za pripravo se uporablja espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Ekstrakcija za 20 mL napitka traja okoli 20 sekund.",
+    preparation: "Za pripravo ristretto-ta uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Ekstrakcija traja okoli 20 sekund. Tako pripravimo okoli 20 mL napitka.",
     caffeine: 1,
-    alternativeNames: "Café serré (Francija), short shot, restricted shot (angleško govoreče države), caffè corto (Italija).",
+    alternativeNames: "Caffè ristretto, caffè corto (Italija), café serré (Francija), short shot, restricted shot (angleško govoreče države).",
     oririn: "Italija, začetek 20. stoletja."
 },
 
@@ -33,7 +33,7 @@ const coffees = [
     cardImage: "images/lungo.png",
     detailImage: "images/lungo_1.png",
     description: "Lungo je italijanski dolgi espresso, pripravljen z enako količino mlete kave kot espresso, vendar s približno dvakrat do trikrat več vode (razmerje kava:voda približno 1:3 do 1:4). Izraz lungo izvira iz italijanščine in pomeni dolg. Ponavadi je količina napitka od 50 mL do 60 mL. Zaradi daljše ekstrakcije se razvije izrazitejša grenkoba in višja vsebnost kofeina kot pri espressu (med 75 mg in 90 mg). Napitek se postreže vroč, pogosto v zelo majhni skodelici.",
-    preparation: "Za pripravo se uporablja espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Ekstrakcija za 60 mL napitka traja okoli eno minuto.",
+    preparation: "Za pripravo lungo-ta uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo tekoče-trdno fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Ekstrakcija traja okoli eno minuto. Tako pripravimo okoli 60 mL napitka.",
     caffeine: 1.5,
     alternativeNames: "Café allongé (Francija, Kanada), long shot (angleško govoreče države).",
     origin: "Italija, začetek 20. stoletja."
