@@ -1126,7 +1126,7 @@ const coffees = [
     id: "liqueur coffee",
     name: "Liqueur coffee",
     category: "alcohol",
-    cardImage: "images/liqueur.jpg",
+    cardImage: "images/liqueur.png",
     detailImage: "images/liqueur_1.jpeg",
     description: "Liqueur coffee je družina vročih kavnih napitkov, pripravljenih iz kavne komponente, alkoholnega likerja (v običajnem razmerju 2:1) in plasti smetane na vrhu, nekateri pa tudi sladkor in razne začimbe. Razširjene so po vsem svetu, njihove različice pa se razlikujejo glede na lokalne običaje in uporabljene alkoholne sestavine. Med najbolj znane različice, katerih imena so praviloma povezana z vrsto uporabljene alkoholne pijače oziroma likerja: Baileys Coffee (z likerjem Baileys), Mexican Coffee (s tekilo in kavnim likerjem Kahlúa), Jamaican Coffee (z likerjem Tia Maria), Gaelic coffee (s škotskim viskijem), Calypso coffee (z rumom), Keoke coffee (z žganjem, kavnim likerjem Kahlúa in temnim kakavovim likerjem). Osnovni način priprave je pri vseh različicah podoben. Ko osvojimo osnovni postopek priprave, lahko preprosto pripravimo tudi druge različice iz te družine. Napitka običajno znese približno 200 mL z vsebnostjo kofeina okoli 95 mg na skodelico.",
     preparation: "Splošno navodilo za pripravo liqueur coffee-ja je sestavljeno iz treh korakov. Prvič, v skodelico nalijemo cca. 113 mL kavne osnove, ki je na katerikoli način pripravljen filtriran kavni napitek (aeropress, pour-over ipd.). Priprava vsake posamezne osnove je opisana v rubriki »Načini priprave« tega vodnika. Sledi dodatek cca. 57 mL alkoholne komponente, katere izbor je odvisen od samega napitka. Napitek nato premešamo in na koncu na vrh položimo še 30 mL stepene smetane, ki jo pripravimo s pomočjo aparata za stepanje.",
