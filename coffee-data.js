@@ -62,7 +62,7 @@ const coffees = [
     preparation: "Pri pripravi americana se najprej s pomočjo espresso aparata pripravi dve porciji espresso-ta – doppio – (fino mleta kava in do 96 °C voda, 30 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg)kar je 60 mL, nato pa se dolije vroča voda (180 mL), kar je glavna razlika v primerjavi z napitkom long black.",
     caffeine: {min: 1.5, max: 2.5},
     alternativeNames: "Americano (globalno).",
-    origin: "Italija, med letoma 1939 in 1945."
+    origin: "Italija, med 1939 in 1945."
 },
 
 {
@@ -96,8 +96,8 @@ const coffees = [
     category: "espresso",
     cardImage: "images/crema.jpg",
     detailImage: "images/crema_1.png",
-    description: "Caffè Crema je alpski evropski kavni napitek, pripravljen kot podaljšani espresso z razmerjem med grobo mleto kavo in vodo približno 1:6 do 1:7, kar znese od 120 mL do 180 mL napitka, prekritega z debelo plastjo kreme. Ime izvira iz izraza, ki ga je že leta 1948 za espresso uporabljalo podjetje Gaggia (proizvajalec kavnih aparatov). Caffè crema lahko razumemo kot različico polne skodelice kavnega napitka, pripravljenega z espresso aparatom. Je daljši celo od lunga, a še vedno ohrani značilno plast kreme na površini. Vsebnost kofeina v napitku je od 90 mg do 120 mg. Postreže se ga vročega v majhni skodelici. Priljubljen je predvsem v Švici ter alpskih obmejnih območjih. V Belgiji pa se običajno streže kot standardna različica tradicionalne kave (café traditionnel). Nekatere različice priprave vključujejo tudi manj intenzivno potlačenje mlete kave v ročki aparata ali nekoliko daljši čas ekstrakcije, približno (do 40 sekund). Ker pri bolj grobem mletju v enako veliko sito običajno spravimo manjšo maso mlete kave, nekateri za pripravo uporabljajo sita za trojni odmerek (angl. triple-shot baskets), da zagotovijo zadostno količino kave.",
-    preparation: "Za pripravo uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo trdno-tekoče bolj grobo mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Čas ekstrakcije je nekoliko krajši od 30 sekund. Tako pripravimo cca. 180 mL napitka.",
+    description: "Caffè crema je alpski evropski kavni napitek, pripravljen kot podaljšani espresso z razmerjem med grobo mleto kavo in vodo približno 1:6 do 1:7, kar znese od 120 mL do 180 mL napitka, prekritega z debelo plastjo kreme. Ime izvira iz izraza, ki ga je že leta 1948 za espresso uporabljalo podjetje Gaggia (proizvajalec kavnih aparatov). Caffè crema lahko razumemo kot različico polne skodelice kavnega napitka, pripravljenega z espresso aparatom. Je daljši celo od lunga, a še vedno ohrani značilno plast kreme na površini. Vsebnost kofeina v napitku je od 90 mg do 120 mg. Postreže se ga vročega v majhni skodelici. Priljubljen je predvsem v Švici ter alpskih obmejnih območjih. V Belgiji pa se običajno streže kot standardna različica tradicionalne kave (café traditionnel). Nekatere različice priprave vključujejo tudi manj intenzivno potlačenje mlete kave v ročki aparata ali nekoliko daljši čas ekstrakcije, približno (do 40 sekund). Ker pri bolj grobem mletju v enako veliko sito običajno spravimo manjšo maso mlete kave, nekateri za pripravo uporabljajo sita za trojni odmerek (angl. triple-shot baskets), da zagotovijo zadostno količino kave.",
+    preparation: "Za pripravo napitka caffè crema uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo trdno-tekoče bolj grobo mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Čas ekstrakcije je nekoliko krajši od 30 sekund. Tako pripravimo cca. 180 mL napitka.",
     caffeine: 2,
     alternativeNames: "Kaffee crème, schümli (Območje Alp), cream coffee (angleško govoreče države).",
     origin: "Območje Alp (Švica, Italija), 9. desetletje 20. stoletja."
@@ -109,7 +109,7 @@ const coffees = [
     category: "espresso",
     cardImage: "images/espresso_romano.png",
     detailImage: "images/espresso_romano_1.jpg",
-    description: "Espresso Romano je espresso, postrežen z rezino limone ali zvitkom njenega olupka na robu skodelice. Njegov izvor ni povsem jasen, vendar najverjetneje ne izvira iz Rima, temveč iz italijansko-ameriške tradicije. Enako kot espresso gre za majhen koncentriran, sirupasti kavni napitek z bogato kremo. Razmerje med fino mleto kavo in vodo je 1:2. Običajna količina napitka znaša med 25 mL in 30 mL, količina samega kofeina pa 64 mg. Napitek se postreže vroč, pogosto v zelo majhni skodelici. Eterična olja iz limonine lupine poudarijo aromo espresso-ta in prvemu požirku dodajo svežo citrusno noto.",
+    description: "Espresso Romano je espresso, postrežen z rezino limone ali zvitkom njenega olupka na robu skodelice. Njegov izvor ni povsem jasen, vendar najverjetneje ne izvira iz Rima, temveč iz italijansko-ameriške tradicije. Enako kot espresso gre za majhen koncentriran, sirupasti kavni napitek z bogato kremo. Razmerje med fino mleto kavo in vodo je 1:2. Običajna količina napitka znaša med 25 mL in 30 mL, količina samega kofeina pa 64 mg. Napitek se postreže vroč, pogosto v majhni skodelici. Eterična olja iz limoninega olupka poudarijo aromo espresso-ta in prvemu požirku dodajo svežo citrusno noto.",
     preparation: "Za pripravo napitka espresso Romano uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo trdno-tekoče fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Čas ekstrakcije je nekoliko krajši od 30 sekund. V skodelico nalijemo cca. 30 mL espresso-ta, nato pa na rob dodamo še rezino limone ali zvitek njenega olupka.",
     caffeine: 1.5,
     alternativeNames: "Caffè al limone, caffè Romano, caffè canarino (Italija).",
@@ -240,7 +240,7 @@ const coffees = [
     cardImage: "images/piccolo_latte.jpg",
     detailImage: "images/piccolo_latte_1.jpg",
     description: "Piccolo latte je avstralski kavni napitek na osnovi porcije ristretta s parjenim mlekom v razmerju od 1:3 do 1:4. Postreže se ga vročega pogosto v zelo majhni skodelici, saj napitka znese zgolj približno 90 mL. Ime piccolo izhaja iz italijanščine in pomeni “majhen”. Lahko ga razumemo kot nekakšen baristov degustacijski latte – ponuja teksturo in kremastost mleka, vendar v manjši količini. Vsebnost kofeina napitka znaša cca. 55 mg.",
-    preparation: "Za pripravo osnove napitka piccolo latte, ena porcija ristretta, uporabimo espresso aparat (fino mleta kava in do 96 °C voda, 20 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg). Prav tako z njim pogosto pripravimo parjeno mleko (toplo mleko, ki ga segrejemo in kremasto prezračimo z vročo vodno paro), 70 mL, s katerim prekrijemo osnovo.",
+    preparation: "Za pripravo osnove napitka piccolo latte, ena porcija ristretta (20 mL), uporabimo espresso aparat (fino mleta kava in do 96 °C voda, 20 sekundna ekstrakcija trdno-tekoče pri cca. 9 barg). Prav tako z njim pogosto pripravimo parjeno mleko (toplo mleko, ki ga segrejemo in kremasto prezračimo z vročo vodno paro), 70 mL, s katerim prekrijemo osnovo.",
     caffeine: 1,
     alternativeNames: "Piccolo (globalno), piccolo coffee, mini latte (angleško govoreče države), macchiato largo (Španija, Portugalska).",
     origin: "Sydney, Avstralija, začetek 21. stoletja."
