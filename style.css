@@ -311,3 +311,40 @@ h6 {
     color: #805536;
     transform: none;
 }
+
+/* Prilagoditev iskalnika za mobilne naprave */
+
+@media (max-width: 600px) {
+
+    .search-box {
+        flex-wrap: wrap;
+        gap: 2px;
+        padding: 6px 12px 8px;
+    }
+
+    /* Iskalno polje v drugi vrstici */
+    .search-box input {
+        order: 2;
+        flex: 1 1 100%;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 10px 5px;
+        font-size: 16px;
+    }
+
+    /* Gumb za iskanje nad poljem */
+    .search-box #search-button {
+        order: 1;
+        margin-left: auto;
+        flex: 0 0 42px;
+    }
+
+    /* Gumb klik na srečo nad poljem */
+    .search-box #lucky-button {
+        order: 1;
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+}
