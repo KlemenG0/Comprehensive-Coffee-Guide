@@ -280,3 +280,34 @@ h6 {
     height: 28px;
     object-fit: contain;
 }
+
+/* Gumb Klik na srečo */
+
+.search-box #lucky-button {
+    width: auto;
+    height: auto;
+    padding: 8px 4px 8px 10px;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+
+    color: #5c3b22;
+    font-size: 14px;
+    font-weight: normal;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    transform: none;
+}
+
+.search-box #lucky-button:hover {
+    background: transparent;
+    color: #805536;
+    transform: none;
+}
