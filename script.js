@@ -226,7 +226,19 @@ if (typeof coffee.caffeine === "number") {
         </div>
 
     `;
+// Samodejno pomakni naslov napitka na vrh zaslona
+    requestAnimationFrame(() => {
 
+        const coffeeTitle = container.querySelector(".coffee-detail h6");
+
+        if (coffeeTitle) {
+            coffeeTitle.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }
+
+    });
 }
 
 // Pretvorba besedila za iskanje brez razlikovanja med velikimi
