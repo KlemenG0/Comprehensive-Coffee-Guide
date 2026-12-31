@@ -175,10 +175,6 @@ if (typeof coffee.caffeine === "number") {
 
         <div class="coffee-detail">
 
-        <p class="category-description">
-        ${categoryDescription}
-        </p>
-
                <h6>${coffee.name}</h6>
 
             <img
