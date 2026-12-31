@@ -76,10 +76,23 @@ function createCard(coffee) {
 
 }
 
-function displayCoffees(list) {
+function displayCoffees(list, category = null) {
 
     container.innerHTML = "";
 
+    // Prikaz opisa izbrane rubrike
+    if (category && categoryDescriptions[category]) {
+
+        const description = document.createElement("p");
+
+        description.className = "category-description";
+        description.textContent = categoryDescriptions[category];
+
+        container.appendChild(description);
+
+    }
+
+    // Prikaz kartic napitkov
     list.forEach(coffee => {
 
         container.appendChild(createCard(coffee));
