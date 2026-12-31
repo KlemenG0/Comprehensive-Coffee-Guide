@@ -145,9 +145,10 @@ h6 {
     height:24px;
 
 }
+
 .category-description {
     text-align: center;
-
+    grid-column: 1 / -1;
 }
 
 /* Iskalnik */
