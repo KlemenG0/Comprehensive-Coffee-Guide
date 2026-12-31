@@ -146,9 +146,11 @@ h6 {
 
 }
 
-.category-description {
-    text-align: center;
-    grid-column: 1 / -1;
+/* Obojestranska poravnava vsebinskih besedil */
+
+.category-description,
+.coffee-detail section p {
+    text-align: justify;
 }
 
 /* Iskalnik */
