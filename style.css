@@ -169,6 +169,7 @@ h6 {
     box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     transition: border-color 0.25s, box-shadow 0.25s,
                 transform 0.25s;
+    gap: 8px;
 }
 
 .search-box:focus-within {
