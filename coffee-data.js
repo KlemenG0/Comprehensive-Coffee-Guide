@@ -23,7 +23,7 @@ const coffees = [
     preparation: "Za pripravo ristretto-ta uporabimo espresso aparat. Napitek je pripravljen z ekstrakcijo trdno-tekoče fino mlete kave z vročo vodo (do 96 °C) pri relativnem tlaku cca. 9 bar. Ekstrakcija traja okoli 20 sekund. Tako pripravimo okoli 20 mL napitka.",
     caffeine: 1,
     alternativeNames: "Caffè ristretto, caffè corto (Italija), café serré (Francija), short shot, restricted shot (angleško govoreče države).",
-    oririn: "Italija, začetek 20. stoletja."
+    origin: "Italija, začetek 20. stoletja."
 },
 
 {
