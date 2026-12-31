@@ -1,6 +1,13 @@
 const container = document.getElementById("coffee-container");
 const title = document.getElementById("category-title");
 
+const searchInput = document.getElementById("coffee-search");
+const searchButton = document.getElementById("search-button");
+const suggestionsBox = document.getElementById("search-suggestions");
+
+let selectedCoffee = null;
+let activeSuggestion = -1;
+
 const categoryNames = {
     all: "Vsi kavni napitki",
     espresso: "Espresso",
@@ -220,6 +227,123 @@ if (typeof coffee.caffeine === "number") {
     `;
 
 }
+
+// Pretvorba besedila za iskanje brez razlikovanja med velikimi
+// in malimi črkami ter naglašenimi znaki.
+function normalizeText(text) {
+    return text
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+}
+
+
+// Prikaz predlogov med tipkanjem
+searchInput.addEventListener("input", () => {
+
+    const query = normalizeText(searchInput.value);
+
+    selectedCoffee = null;
+    activeSuggestion = -1;
+
+    suggestionsBox.innerHTML = "";
+
+    if (!query) {
+        suggestionsBox.classList.remove("active");
+        return;
+    }
+
+    const matches = coffees.filter(coffee =>
+        normalizeText(coffee.name).startsWith(query)
+    );
+
+    if (matches.length === 0) {
+        suggestionsBox.classList.remove("active");
+        return;
+    }
+
+    matches.forEach(coffee => {
+
+        const suggestion = document.createElement("button");
+
+        suggestion.type = "button";
+        suggestion.className = "search-suggestion";
+        suggestion.textContent = coffee.name;
+
+        suggestion.addEventListener("click", () => {
+
+            selectedCoffee = coffee;
+
+            searchInput.value = coffee.name;
+
+            openSelectedCoffee();
+
+        });
+
+        suggestionsBox.appendChild(suggestion);
+
+    });
+
+    suggestionsBox.classList.add("active");
+
+});
+
+
+// Odpri izbrani napitek
+function openSelectedCoffee() {
+
+    if (!selectedCoffee) {
+        return;
+    }
+
+    history.pushState(
+        {},
+        "",
+        "?coffee=" + encodeURIComponent(selectedCoffee.id)
+    );
+
+    showCoffee(selectedCoffee);
+
+    suggestionsBox.classList.remove("active");
+
+    searchInput.value = selectedCoffee.name;
+
+}
+
+
+// Enter ne sproži iskanja
+searchInput.addEventListener("keydown", event => {
+
+    if (event.key === "Enter") {
+        event.preventDefault();
+    }
+
+    if (event.key === "Escape") {
+        suggestionsBox.classList.remove("active");
+    }
+
+});
+
+
+// Klik na lupo brez izbranega predloga ne naredi ničesar
+searchButton.addEventListener("click", () => {
+
+    if (selectedCoffee) {
+        openSelectedCoffee();
+    }
+
+});
+
+
+// Zapiranje predlogov ob kliku zunaj iskalnika
+document.addEventListener("click", event => {
+
+    if (!event.target.closest(".search-wrapper")) {
+        suggestionsBox.classList.remove("active");
+    }
+
+});
 
 function openFromQR() {
 
