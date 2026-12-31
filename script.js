@@ -151,8 +151,6 @@ function createBeans(value) {
 function showCoffee(coffee) {
 
     title.textContent = categoryNames[coffee.category];
-    
-    const categoryDescription = categoryDescriptions[coffee.category];
 
   let beans = "";
 
