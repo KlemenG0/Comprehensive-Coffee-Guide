@@ -338,6 +338,20 @@ searchButton.addEventListener("click", () => {
 
 });
 
+// Klik na srečo – odpri naključno izbran kavni napitek
+luckyButton.addEventListener("click", () => {
+
+    if (!Array.isArray(coffees) || coffees.length === 0) {
+        return;
+    }
+
+    selectedCoffee = coffees[
+        Math.floor(Math.random() * coffees.length)
+    ];
+
+    openSelectedCoffee();
+
+});
 
 // Zapiranje predlogov ob kliku zunaj iskalnika
 document.addEventListener("click", event => {
