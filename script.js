@@ -109,17 +109,17 @@ function filterCoffee(category) {
 
     title.textContent = categoryNames[category];
 
-    if (category === "all") {
+if (category === "all") {
 
-        displayCoffees(coffees);
+    displayCoffees(coffees, "all");
 
-        return;
+    return;
 
-    }
+}
 
-    const filtered = coffees.filter(coffee => coffee.category === category);
+const filtered = coffees.filter(coffee => coffee.category === category);
 
-    displayCoffees(filtered);
+displayCoffees(filtered, category);
 
 }
 
