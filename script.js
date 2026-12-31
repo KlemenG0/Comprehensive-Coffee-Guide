@@ -4,6 +4,7 @@ const title = document.getElementById("category-title");
 const searchInput = document.getElementById("coffee-search");
 const searchButton = document.getElementById("search-button");
 const suggestionsBox = document.getElementById("search-suggestions");
+const luckyButton = document.getElementById("lucky-button");
 
 let selectedCoffee = null;
 let activeSuggestion = -1;
