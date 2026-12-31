@@ -186,7 +186,7 @@ if (typeof coffee.caffeine === "number") {
 
                 <h5>Opis</h5>
 
-                <p style="text-align: center;">${coffee.description}</p>
+                <p>${coffee.description}</p>
 
             </section>
 
@@ -195,7 +195,7 @@ if (typeof coffee.caffeine === "number") {
 
             <h5>Priprava</h5>
 
-            <p style="text-align: center;">${coffee.preparation}</p>
+            <p>${coffee.preparation}</p>
 
             </section>
             ` : ""}
@@ -218,7 +218,7 @@ if (typeof coffee.caffeine === "number") {
 
                 <h5>Alternativna imena</h5>
 
-                <p style="text-align: center;">${coffee.alternativeNames}</p>
+                <p>${coffee.alternativeNames}</p>
 
             </section>
             
@@ -226,7 +226,7 @@ if (typeof coffee.caffeine === "number") {
 
                 <h5>Izvor</h5>
 
-                <p style="text-align: center;">${coffee.origin}</p>
+                <p>${coffee.origin}</p>
 
             </section>
 
