@@ -194,18 +194,20 @@ h6 {
 
 .search-box button {
     border: none;
-    background: #5c3b22;
-    color: white;
+    background: transparent;
+    color: inherit;
     border-radius: 50%;
     width: 42px;
     height: 42px;
-    font-size: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     cursor: pointer;
-    transition: background 0.2s, transform 0.2s;
+    transition: transform 0.2s;
 }
 
 .search-box button:hover {
-    background: #805536;
+    background: transparent;
     transform: scale(1.08);
 }
 
@@ -274,8 +276,7 @@ h6 {
 
 .search-icon {
     display: block;
-    width: 24px;
-    height: 24px;
+    width: 28px;
+    height: 28px;
     object-fit: contain;
-    filter: brightness(0) invert(1);
 }
