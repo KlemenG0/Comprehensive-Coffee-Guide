@@ -154,7 +154,7 @@ h6 {
 .search-wrapper {
     position: relative;
     width: 90%;
-    max-width: 500px;
+    max-width: 650px;
     margin: 35px auto 0 auto;
     z-index: 10;
 }
