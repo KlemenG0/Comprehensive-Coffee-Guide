@@ -329,8 +329,10 @@ searchInput.addEventListener("keydown", event => {
 // Klik na lupo brez izbranega predloga ne naredi ničesar
 searchButton.addEventListener("click", () => {
 
-    if (selectedCoffee) {
-        openSelectedCoffee();
+    const firstSuggestion = suggestionsBox.querySelector(".search-suggestion");
+
+    if (firstSuggestion) {
+        firstSuggestion.click();
     }
 
 });
