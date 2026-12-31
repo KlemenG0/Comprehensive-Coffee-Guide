@@ -285,9 +285,12 @@ h6 {
 
 .search-box #lucky-button {
     width: auto;
+    min-width: max-content;
     height: auto;
-    padding: 8px 4px 8px 10px;
+    flex: 0 0 auto;
+    white-space: nowrap;
 
+    padding: 8px 4px 8px 10px;
     background: transparent;
     border: none;
     border-radius: 0;
@@ -296,14 +299,10 @@ h6 {
     font-size: 14px;
     font-weight: normal;
 
-    white-space: nowrap;
     cursor: pointer;
-
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
-    transform: none;
 }
 
 .search-box #lucky-button:hover {
