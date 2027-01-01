@@ -136,6 +136,71 @@ function filterCoffee(category) {
 
     showSkeletonCards();
 
+
+function showSkeletonDetail(coffee) {
+
+    container.innerHTML = `
+
+        <div class="skeleton-detail">
+
+            <div class="skeleton skeleton-detail-title"></div>
+
+            <div class="skeleton skeleton-detail-image"></div>
+
+            <section class="skeleton-section">
+
+                <div class="skeleton skeleton-heading"></div>
+
+                <div class="skeleton skeleton-text"></div>
+                <div class="skeleton skeleton-text"></div>
+                <div class="skeleton skeleton-text short"></div>
+
+            </section>
+
+            ${coffee.preparation ? `
+            <section class="skeleton-section">
+
+                <div class="skeleton skeleton-heading"></div>
+
+                <div class="skeleton skeleton-text"></div>
+                <div class="skeleton skeleton-text short"></div>
+
+            </section>
+            ` : ""}
+
+            ${coffee.caffeine !== undefined ? `
+            <section class="skeleton-section">
+
+                <div class="skeleton skeleton-heading"></div>
+
+                <div class="skeleton skeleton-beans"></div>
+
+            </section>
+            ` : ""}
+
+            <section class="skeleton-section">
+
+                <div class="skeleton skeleton-heading"></div>
+
+                <div class="skeleton skeleton-text short"></div>
+
+            </section>
+
+            <section class="skeleton-section">
+
+                <div class="skeleton skeleton-heading"></div>
+
+                <div class="skeleton skeleton-text"></div>
+                <div class="skeleton skeleton-text short"></div>
+
+            </section>
+
+        </div>
+
+    `;
+
+}
+    
     setTimeout(() => {
 
         displayCoffees(filtered, category);
