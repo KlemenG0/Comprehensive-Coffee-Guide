@@ -210,10 +210,6 @@ function showSkeletonDetail(coffee) {
 
 }
 
-
-function createBeans(value) {
-
-
 function createBeans(value) {
     let html = "";
 
