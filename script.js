@@ -234,104 +234,112 @@ function createBeans(value) {
     return html;
 }
 
+
 function showCoffee(coffee) {
 
     title.textContent = categoryNames[coffee.category];
 
-  let beans = "";
+    showSkeletonDetail(coffee);
 
-if (typeof coffee.caffeine === "number") {
+    setTimeout(() => {
 
-    if (coffee.caffeine === 0) {
-        beans = "-";
-    } else {
-        beans = createBeans(coffee.caffeine);
-    }
+        let beans = "";
 
-} else if (coffee.caffeine) {
+        if (typeof coffee.caffeine === "number") {
 
-    beans =
-        createBeans(coffee.caffeine.min) +
-        `<span class="bean-range">–</span>` +
-        createBeans(coffee.caffeine.max);
+            if (coffee.caffeine === 0) {
+                beans = "-";
+            } else {
+                beans = createBeans(coffee.caffeine);
+            }
 
-}
+        } else if (coffee.caffeine) {
 
-    container.innerHTML = `
+            beans =
+                createBeans(coffee.caffeine.min) +
+                `<span class="bean-range">–</span>` +
+                createBeans(coffee.caffeine.max);
 
-        <div class="coffee-detail">
+        }
 
-               <h6>${coffee.name}</h6>
+        container.innerHTML = `
 
-            <img
-            src="${coffee.detailImage}"
-            alt="${coffee.name}"
-            class="detail-image">
+            <div class="coffee-detail">
 
-            <section>
+                <h6>${coffee.name}</h6>
 
-                <h5>Opis</h5>
+                <img
+                    src="${coffee.detailImage}"
+                    alt="${coffee.name}"
+                    class="detail-image">
 
-                <p>${coffee.description}</p>
+                <section>
 
-            </section>
+                    <h5>Opis</h5>
 
-            ${coffee.preparation ? `
-            <section>
+                    <p>${coffee.description}</p>
 
-            <h5>Priprava</h5>
+                </section>
 
-            <p>${coffee.preparation}</p>
+                ${coffee.preparation ? `
+                <section>
 
-            </section>
-            ` : ""}
+                    <h5>Priprava</h5>
 
-            ${coffee.caffeine !== undefined ? `
-            <section>
+                    <p>${coffee.preparation}</p>
 
-            <h5>Kofeinska moč</h5>
+                </section>
+                ` : ""}
 
-            <div class="beans">
+                ${coffee.caffeine !== undefined ? `
+                <section>
 
-            ${beans}
+                    <h5>Kofeinska moč</h5>
+
+                    <div class="beans">
+
+                        ${beans}
+
+                    </div>
+
+                </section>
+                ` : ""}
+
+                <section>
+
+                    <h5>Alternativna imena</h5>
+
+                    <p>${coffee.alternativeNames}</p>
+
+                </section>
+
+                <section>
+
+                    <h5>Izvor</h5>
+
+                    <p>${coffee.origin}</p>
+
+                </section>
 
             </div>
 
-            </section>
-            ` : ""}
-            
-            <section>
+        `;
 
-                <h5>Alternativna imena</h5>
+        requestAnimationFrame(() => {
 
-                <p>${coffee.alternativeNames}</p>
+            const coffeeTitle = container.querySelector(".coffee-detail h6");
 
-            </section>
-            
-            <section>
+            if (coffeeTitle) {
+                coffeeTitle.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }
 
-                <h5>Izvor</h5>
+        });
 
-                <p>${coffee.origin}</p>
+    }, 350);
 
-            </section>
-
-        </div>
-
-    `;
-// Samodejno pomakni naslov napitka na vrh zaslona
-    requestAnimationFrame(() => {
-
-        const coffeeTitle = container.querySelector(".coffee-detail h6");
-
-        if (coffeeTitle) {
-            coffeeTitle.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-        }
-
-    });
 }
 
 // Pretvorba besedila za iskanje brez razlikovanja med velikimi
