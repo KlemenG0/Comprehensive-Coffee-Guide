@@ -76,6 +76,27 @@ function createCard(coffee) {
 
 }
 
+function showSkeletonCards(count = 8) {
+
+    container.innerHTML = "";
+
+    for (let i = 0; i < count; i++) {
+
+        const card = document.createElement("div");
+
+        card.className = "skeleton-card";
+
+        card.innerHTML = `
+            <div class="skeleton skeleton-image"></div>
+            <div class="skeleton skeleton-title"></div>
+        `;
+
+        container.appendChild(card);
+
+    }
+
+}
+
 function displayCoffees(list, category = null) {
 
     container.innerHTML = "";
