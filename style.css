@@ -352,3 +352,47 @@ h6 {
     }
 
 }
+
+/* Skeleton loading – kartice napitkov */
+
+.skeleton-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        #eee8e1 25%,
+        #f8f5f0 50%,
+        #eee8e1 75%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.4s ease-in-out infinite;
+    border-radius: 6px;
+}
+
+.skeleton-image {
+    width: 90%;
+    height: 140px;
+    margin: 10px auto 15px auto;
+    border-radius: 10px;
+}
+
+.skeleton-title {
+    width: 70%;
+    height: 22px;
+    margin: 10px auto;
+}
+
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
