@@ -125,16 +125,22 @@ function displayCoffees(list, category = null) {
 function filterCoffee(category) {
 
     console.log(category);
-    
+
     history.pushState({}, "", window.location.pathname);
 
     title.textContent = categoryNames[category];
 
-if (category === "all") {
+    const filtered = category === "all"
+        ? coffees
+        : coffees.filter(coffee => coffee.category === category);
 
-    displayCoffees(coffees, "all");
+    showSkeletonCards();
 
-    return;
+    setTimeout(() => {
+
+        displayCoffees(filtered, category);
+
+    }, 350);
 
 }
 
