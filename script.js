@@ -122,6 +122,7 @@ function displayCoffees(list, category = null) {
 
 }
 
+
 function filterCoffee(category) {
 
     console.log(category);
@@ -135,6 +136,14 @@ function filterCoffee(category) {
         : coffees.filter(coffee => coffee.category === category);
 
     showSkeletonCards();
+
+    setTimeout(() => {
+
+        displayCoffees(filtered, category);
+
+    }, 350);
+
+}
 
 
 function showSkeletonDetail(coffee) {
@@ -200,14 +209,10 @@ function showSkeletonDetail(coffee) {
     `;
 
 }
-    
-    setTimeout(() => {
 
-        displayCoffees(filtered, category);
 
-    }, 350);
+function createBeans(value) {
 
-}
 
 function createBeans(value) {
     let html = "";
