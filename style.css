@@ -326,7 +326,7 @@ h6 {
         padding: 6px 12px 8px;
     }
 
-    /* Iskalno polje v drugi vrstici */
+/* Iskalno polje v drugi vrstici */
     .search-box input {
         order: 2;
         flex: 1 1 100%;
@@ -442,4 +442,12 @@ h6 {
     width: 130px;
     height: 24px;
     margin: 15px auto;
+}
+
+.category-description {
+    grid-column: 1 / -1;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: justify;
+    margin: 0 0 20px 0;
 }
