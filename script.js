@@ -144,12 +144,6 @@ function filterCoffee(category) {
 
 }
 
-const filtered = coffees.filter(coffee => coffee.category === category);
-
-displayCoffees(filtered, category);
-
-}
-
 function createBeans(value) {
     let html = "";
 
